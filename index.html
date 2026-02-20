@@ -17,15 +17,12 @@ html { font-size: 16px; }
 body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; overflow-x:hidden; }
 h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 
-/* ── SCREENS ── */
 .screen { display:none; min-height:100vh; flex-direction:column; align-items:center; justify-content:center; padding:1.5rem; position:relative; }
 .screen.active { display:flex; }
 
-/* ── STARFIELD BG ── */
 #starfield { position:fixed; top:0; left:0; width:100%; height:100%; z-index:0; pointer-events:none; }
 .screen { z-index:1; }
 
-/* ── SPLASH ── */
 #splash { text-align:center; }
 #splash .logo { font-family:'Orbitron'; font-size:clamp(1.8rem,5vw,3.5rem); font-weight:900; letter-spacing:.15em; background:linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; text-shadow:0 0 40px rgba(0,229,255,.3); margin-bottom:.3rem; }
 #splash .subtitle { font-family:'Orbitron'; font-size:clamp(.7rem,2vw,1rem); color:var(--dim); letter-spacing:.3em; text-transform:uppercase; margin-bottom:2rem; }
@@ -37,7 +34,6 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 .btn.green { border-color:var(--accent2); color:var(--accent2); }
 .btn.green:hover { background:var(--accent2); color:var(--bg); }
 
-/* ── LEAD FORM ── */
 #leadform { text-align:center; }
 #leadform h2 { font-size:clamp(1rem,3vw,1.5rem); color:var(--accent); margin-bottom:.5rem; letter-spacing:.1em; }
 #leadform p { color:var(--dim); margin-bottom:1.5rem; font-size:.9rem; }
@@ -49,14 +45,12 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 .form-card .btn { width:100%; margin-top:.5rem; }
 .form-err { color:var(--danger); font-size:.8rem; margin-bottom:.5rem; display:none; }
 
-/* ── BRIEFING (pre-round) ── */
 #briefing { text-align:center; }
 .briefing-badge { display:inline-flex; align-items:center; gap:.5rem; background:rgba(0,229,255,.1); border:1px solid rgba(0,229,255,.3); border-radius:20px; padding:.4rem 1.2rem; font-family:'Orbitron'; font-size:.75rem; color:var(--accent); letter-spacing:.15em; margin-bottom:1.5rem; }
 #briefing h2 { font-size:clamp(1.2rem,3.5vw,2rem); margin-bottom:.3rem; color:var(--gold); }
 #briefing h3 { font-size:clamp(.8rem,2vw,1.1rem); color:var(--dim); font-weight:400; margin-bottom:1.5rem; letter-spacing:.08em; }
 #briefing .round-desc { max-width:520px; line-height:1.7; color:var(--text); margin-bottom:2rem; font-size:.95rem; }
 
-/* ── SCENARIO ── */
 #scenario { text-align:center; max-width:800px; margin:0 auto; }
 .hud { display:flex; justify-content:space-between; align-items:center; width:100%; max-width:760px; margin-bottom:1.5rem; flex-wrap:wrap; gap:.5rem; }
 .hud-left, .hud-right { display:flex; align-items:center; gap:.8rem; }
@@ -86,7 +80,6 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 
 .next-btn-wrap { margin-top:1.5rem; text-align:center; display:none; }
 
-/* ── MINI GAUGES (in-game) ── */
 .mini-gauges { display:flex; gap:.6rem; flex-wrap:wrap; justify-content:center; margin-bottom:1rem; }
 .mini-gauge { display:flex; flex-direction:column; align-items:center; gap:.2rem; }
 .mini-gauge .mg-icon { font-size:1.1rem; }
@@ -94,7 +87,6 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 .mini-gauge .mg-fill { height:100%; border-radius:3px; transition:width .5s ease; }
 .mini-gauge .mg-val { font-family:'Orbitron'; font-size:.55rem; color:var(--dim); }
 
-/* ── RESULTS ── */
 #results { text-align:center; padding:2rem 1.5rem; }
 .results-card { background:var(--panel); border:1px solid var(--panel-border); border-radius:12px; padding:2.5rem 2rem; max-width:640px; width:100%; }
 .maturity-badge { display:inline-block; font-family:'Orbitron'; font-size:clamp(.8rem,2.5vw,1.1rem); font-weight:700; padding:.6rem 2rem; border-radius:30px; margin:1rem 0 .5rem; letter-spacing:.1em; }
@@ -106,11 +98,9 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 .maturity-title { font-family:'Orbitron'; font-size:clamp(1.1rem,3vw,1.6rem); margin-bottom:.3rem; }
 .percentile { font-size:.9rem; color:var(--dim); margin-bottom:2rem; }
 
-/* Radar */
 .radar-wrap { display:flex; justify-content:center; margin:1.5rem 0; }
 #radarCanvas { max-width:300px; max-height:300px; width:100%; height:auto; }
 
-/* Result gauges */
 .result-gauges { display:flex; flex-wrap:wrap; justify-content:center; gap:1.2rem; margin:1.5rem 0; }
 .res-gauge { text-align:center; width:100px; }
 .res-gauge .rg-icon { font-size:1.5rem; }
@@ -131,11 +121,15 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 .cta-box h3 { font-size:clamp(.8rem,2vw,1rem); color:var(--gold); margin-bottom:.5rem; }
 .cta-box p { font-size:.85rem; color:var(--dim); line-height:1.6; margin-bottom:1rem; }
 
-/* ── FLIGHT PATH ── */
 .flight-path-wrap { margin:1.5rem 0; }
 #flightCanvas { max-width:600px; width:100%; height:auto; }
 
-/* ── RESPONSIVE ── */
+/* Language Toggle */
+.lang-toggle { position:fixed; top:1rem; right:1rem; z-index:1000; display:flex; background:rgba(17,24,39,.85); border:1px solid var(--panel-border); border-radius:20px; padding:3px; backdrop-filter:blur(10px); }
+.lang-toggle button { font-family:'Orbitron'; font-size:.65rem; font-weight:600; padding:.4rem .9rem; border:none; border-radius:16px; cursor:pointer; transition:all .3s; letter-spacing:.1em; background:transparent; color:var(--dim); }
+.lang-toggle button.active { background:var(--accent); color:var(--bg); }
+.lang-toggle button:hover:not(.active) { color:var(--text); }
+
 @media(max-width:600px){
   .scenario-card { padding:1.2rem; }
   .hud { flex-direction:column; align-items:flex-start; }
@@ -144,7 +138,6 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
   .res-gauge { width:80px; }
 }
 
-/* ── ANIMATIONS ── */
 @keyframes pulse { 0%,100%{ opacity:1; } 50%{ opacity:.5; } }
 @keyframes glow { 0%,100%{ box-shadow:0 0 5px rgba(0,229,255,.3); } 50%{ box-shadow:0 0 20px rgba(0,229,255,.6); } }
 .pulse { animation:pulse 2s infinite; }
@@ -155,27 +148,33 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 <div class="scanline"></div>
 <canvas id="starfield"></canvas>
 
+<!-- Language Toggle -->
+<div class="lang-toggle" id="langToggle">
+  <button id="langEN" class="active" onclick="setLang('en')">EN</button>
+  <button id="langES" onclick="setLang('es')">ES</button>
+</div>
+
 <!-- ═══ SPLASH ═══ -->
 <div id="splash" class="screen active">
   <div class="logo">FLIGHT COMMANDER</div>
-  <div class="subtitle">Safety Culture Simulator</div>
-  <p class="tagline">You've just been appointed Chief Safety Officer at Pacific Winds Airlines. <br>20 critical decisions. 5 rounds. Your choices shape the airline's fate.</p>
-  <button class="btn" onclick="showScreen('leadform')">BEGIN MISSION</button>
-  <p style="margin-top:1.5rem;font-size:.7rem;color:var(--dim)">Created by Daniel Meléndez · 45-Year Fighter Pilot Veteran</p>
+  <div class="subtitle" data-i18n="subtitle">Safety Culture Simulator</div>
+  <p class="tagline" data-i18n="tagline">You've just been appointed Chief Safety Officer at Pacific Winds Airlines. <br>20 critical decisions. 5 rounds. Your choices shape the airline's fate.</p>
+  <button class="btn" onclick="showScreen('leadform')" data-i18n="beginMission">BEGIN MISSION</button>
+  <p style="margin-top:1.5rem;font-size:.7rem;color:var(--dim)" data-i18n="credits">Created by Daniel Meléndez · 45-Year Fighter Pilot Veteran</p>
 </div>
 
 <!-- ═══ LEAD FORM ═══ -->
 <div id="leadform" class="screen">
-  <h2>PILOT REGISTRATION</h2>
-  <p>Complete your briefing credentials to begin the simulation.</p>
+  <h2 data-i18n="pilotReg">PILOT REGISTRATION</h2>
+  <p data-i18n="pilotRegSub">Complete your briefing credentials to begin the simulation.</p>
   <div class="form-card">
-    <div class="form-err" id="formErr">Please fill in all required fields.</div>
-    <input type="text" id="fName" placeholder="Full Name *" required>
-    <input type="email" id="fEmail" placeholder="Work Email *" required>
-    <input type="text" id="fCompany" placeholder="Company / Organization *" required>
-    <input type="text" id="fTitle" placeholder="Job Title *" required>
-    <select id="fCountry"><option value="">Select Country *</option></select>
-    <button class="btn gold" onclick="submitLead()" style="margin-top:.5rem">CLEAR FOR TAKEOFF</button>
+    <div class="form-err" id="formErr" data-i18n="formErr">Please fill in all required fields.</div>
+    <input type="text" id="fName" data-ph-i18n="phName" placeholder="Full Name *" required>
+    <input type="email" id="fEmail" data-ph-i18n="phEmail" placeholder="Work Email *" required>
+    <input type="text" id="fCompany" data-ph-i18n="phCompany" placeholder="Company / Organization *" required>
+    <input type="text" id="fTitle" data-ph-i18n="phTitle" placeholder="Job Title *" required>
+    <select id="fCountry"><option value="" data-i18n="selCountry">Select Country *</option></select>
+    <button class="btn gold" onclick="submitLead()" style="margin-top:.5rem" data-i18n="clearForTakeoff">CLEAR FOR TAKEOFF</button>
   </div>
 </div>
 
@@ -185,7 +184,7 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
   <h2 id="briefTitle">Round 1: First 90 Days</h2>
   <h3 id="briefSub">Leadership Commitment</h3>
   <p class="round-desc" id="briefDesc"></p>
-  <button class="btn green" onclick="startRound()">COMMENCE</button>
+  <button class="btn green" onclick="startRound()" data-i18n="commence">COMMENCE</button>
 </div>
 
 <!-- ═══ SCENARIO ═══ -->
@@ -206,7 +205,7 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
     <p class="sc-desc" id="scDesc"></p>
     <div class="choices" id="choicesDiv"></div>
     <div class="feedback-box" id="feedbackBox">
-      <h4>DEBRIEF</h4>
+      <h4 data-i18n="debrief">DEBRIEF</h4>
       <p id="feedbackText"></p>
       <div class="pts-display" id="ptsDisplay"></div>
     </div>
@@ -219,7 +218,7 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
 <!-- ═══ RESULTS ═══ -->
 <div id="results" class="screen">
   <div class="results-card">
-    <p style="font-family:'Orbitron';font-size:.65rem;color:var(--dim);letter-spacing:.2em;margin-bottom:.5rem">MISSION COMPLETE</p>
+    <p style="font-family:'Orbitron';font-size:.65rem;color:var(--dim);letter-spacing:.2em;margin-bottom:.5rem" data-i18n="missionComplete">MISSION COMPLETE</p>
     <div id="maturityBadge" class="maturity-badge lvl3">LEVEL 3</div>
     <h2 class="maturity-title" id="maturityTitle">Calculative</h2>
     <p class="percentile" id="percentileText">You scored better than 62% of aviation leaders</p>
@@ -233,252 +232,279 @@ h1,h2,h3,h4,.label { font-family:'Orbitron',monospace; }
     <div class="briefing-text" id="personalBrief"></div>
 
     <div class="share-section">
-      <p>Share your results & challenge your peers:</p>
+      <p data-i18n="shareText">Share your results & challenge your peers:</p>
       <div class="share-btns">
         <button class="btn" onclick="shareLinkedIn()">LinkedIn</button>
         <button class="btn" onclick="shareTwitter()">Twitter / X</button>
-        <button class="btn" onclick="copyResult()">Copy Link</button>
+        <button class="btn" onclick="copyResult()" data-i18n="copyLink">Copy Link</button>
       </div>
     </div>
 
     <div class="cta-box">
-      <h3>🎯 Ready for the Real Assessment?</h3>
-      <p>This simulation is inspired by real Safety Culture Maturity frameworks. Daniel Meléndez — a 45-year Colombian Air Force Fighter Pilot veteran — conducts in-depth assessments for airlines and aviation organizations worldwide.</p>
-      <button class="btn gold" onclick="window.open('https://calendly.com/danielmelendez','_blank')">Book a Consultation</button>
+      <h3 data-i18n="ctaTitle">🎯 Ready for the Real Assessment?</h3>
+      <p data-i18n="ctaDesc">This simulation is inspired by real Safety Culture Maturity frameworks. Daniel Meléndez — a 45-year Colombian Air Force Fighter Pilot veteran — conducts in-depth assessments for airlines and aviation organizations worldwide.</p>
+      <button class="btn gold" onclick="window.open('https://calendly.com/danielmelendez','_blank')" data-i18n="bookConsult">Book a Consultation</button>
     </div>
 
-    <button class="btn" style="margin-top:1.5rem" onclick="restartGame()">REPLAY MISSION</button>
+    <button class="btn" style="margin-top:1.5rem" onclick="restartGame()" data-i18n="replay">REPLAY MISSION</button>
   </div>
 </div>
 
 <script>
 // ═══════════════════════════════════════
+// LANGUAGE SYSTEM
+// ═══════════════════════════════════════
+let currentLang = localStorage.getItem('fc_lang') || 'en';
+
+const UI_STRINGS = {
+  en: {
+    subtitle: 'Safety Culture Simulator',
+    tagline: 'You\'ve just been appointed Chief Safety Officer at Pacific Winds Airlines. <br>20 critical decisions. 5 rounds. Your choices shape the airline\'s fate.',
+    beginMission: 'BEGIN MISSION',
+    credits: 'Created by Daniel Meléndez · 45-Year Fighter Pilot Veteran',
+    pilotReg: 'PILOT REGISTRATION',
+    pilotRegSub: 'Complete your briefing credentials to begin the simulation.',
+    formErr: 'Please fill in all required fields.',
+    phName: 'Full Name *',
+    phEmail: 'Work Email *',
+    phCompany: 'Company / Organization *',
+    phTitle: 'Job Title *',
+    selCountry: 'Select Country *',
+    clearForTakeoff: 'CLEAR FOR TAKEOFF',
+    commence: 'COMMENCE',
+    debrief: 'DEBRIEF',
+    missionComplete: 'MISSION COMPLETE',
+    shareText: 'Share your results & challenge your peers:',
+    copyLink: 'Copy Link',
+    ctaTitle: '🎯 Ready for the Real Assessment?',
+    ctaDesc: 'This simulation is inspired by real Safety Culture Maturity frameworks. Daniel Meléndez — a 45-year Colombian Air Force Fighter Pilot veteran — conducts in-depth assessments for airlines and aviation organizations worldwide.',
+    bookConsult: 'Book a Consultation',
+    replay: 'REPLAY MISSION',
+    nextScenario: 'NEXT SCENARIO',
+    nextRound: 'NEXT ROUND',
+    viewResults: 'VIEW RESULTS',
+    option: 'OPTION',
+    round: 'ROUND',
+    scenario: 'SCENARIO',
+    level: 'LEVEL',
+    scoredBetter: 'You scored better than {pct}% of aviation leaders',
+    priorityAreas: '🎯 Priority Development Areas',
+    overall: 'Overall',
+    copied: 'Copied to clipboard!',
+    shareMsg: '✈️ I scored Level {lvl}: {name} on Flight Commander: Safety Culture Simulator! Can you beat me?\n\n🛡️ Leadership · 📢 Reporting · 📘 Learning · ⚖️ Justice · 📡 Foresight\n\nPlay now 👇'
+  },
+  es: {
+    subtitle: 'Simulador de Cultura de Seguridad',
+    tagline: 'Acabas de ser nombrado Director de Seguridad en Pacific Winds Airlines. <br>20 decisiones críticas. 5 rondas. Tus decisiones determinan el destino de la aerolínea.',
+    beginMission: 'INICIAR MISIÓN',
+    credits: 'Creado por Daniel Meléndez · Veterano Piloto de Combate con 45 Años de Experiencia',
+    pilotReg: 'REGISTRO DE PILOTO',
+    pilotRegSub: 'Completa tus credenciales de briefing para iniciar la simulación.',
+    formErr: 'Por favor completa todos los campos obligatorios.',
+    phName: 'Nombre Completo *',
+    phEmail: 'Correo Corporativo *',
+    phCompany: 'Empresa / Organización *',
+    phTitle: 'Cargo *',
+    selCountry: 'Seleccionar País *',
+    clearForTakeoff: 'AUTORIZADO PARA DESPEGUE',
+    commence: 'COMENZAR',
+    debrief: 'INFORME POST-MISIÓN',
+    missionComplete: 'MISIÓN COMPLETADA',
+    shareText: 'Comparte tus resultados y desafía a tus colegas:',
+    copyLink: 'Copiar Enlace',
+    ctaTitle: '🎯 ¿Listo para la Evaluación Real?',
+    ctaDesc: 'Esta simulación está inspirada en marcos reales de Madurez de Cultura de Seguridad. Daniel Meléndez — veterano de 45 años como Piloto de Combate de la Fuerza Aérea Colombiana — realiza evaluaciones exhaustivas para aerolíneas y organizaciones de aviación en todo el mundo.',
+    bookConsult: 'Agendar Consulta',
+    replay: 'REPETIR MISIÓN',
+    nextScenario: 'SIGUIENTE ESCENARIO',
+    nextRound: 'SIGUIENTE RONDA',
+    viewResults: 'VER RESULTADOS',
+    option: 'OPCIÓN',
+    round: 'RONDA',
+    scenario: 'ESCENARIO',
+    level: 'NIVEL',
+    scoredBetter: 'Obtuviste mejor puntaje que el {pct}% de los líderes de aviación',
+    priorityAreas: '🎯 Áreas Prioritarias de Desarrollo',
+    overall: 'General',
+    copied: '¡Copiado al portapapeles!',
+    shareMsg: '✈️ Obtuve Nivel {lvl}: {name} en Flight Commander: Simulador de Cultura de Seguridad. ¿Puedes superarme?\n\n🛡️ Liderazgo · 📢 Reporte · 📘 Aprendizaje · ⚖️ Justicia · 📡 Previsión\n\nJuega ahora 👇'
+  }
+};
+
+function t(key){ return UI_STRINGS[currentLang][key] || UI_STRINGS.en[key] || key; }
+
+function setLang(lang){
+  currentLang = lang;
+  localStorage.setItem('fc_lang', lang);
+  document.getElementById('langEN').classList.toggle('active', lang==='en');
+  document.getElementById('langES').classList.toggle('active', lang==='es');
+  document.documentElement.lang = lang;
+  applyUIStrings();
+  // Re-render active screen content
+  refreshActiveScreen();
+}
+
+function applyUIStrings(){
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    const val = t(key);
+    if(val) el.innerHTML = val;
+  });
+  document.querySelectorAll('[data-ph-i18n]').forEach(el => {
+    const key = el.getAttribute('data-ph-i18n');
+    const val = t(key);
+    if(val) el.placeholder = val;
+  });
+}
+
+function refreshActiveScreen(){
+  const activeScreen = document.querySelector('.screen.active');
+  if(!activeScreen) return;
+  const id = activeScreen.id;
+  if(id === 'briefing'){
+    const r = getCurrentRoundData();
+    if(r){
+      document.getElementById('briefTitle').textContent = r.title;
+      document.getElementById('briefSub').textContent = r.sub;
+      document.getElementById('briefDesc').textContent = r.desc;
+    }
+  } else if(id === 'scenario'){
+    // Only re-render if no choice has been made for current scenario
+    if(state.choices[state.currentScenario] === undefined) renderScenario();
+  } else if(id === 'results'){
+    showResults();
+  }
+}
+
+// ═══════════════════════════════════════
 // GAME DATA
 // ═══════════════════════════════════════
-const DIMS = ['Leadership','Reporting','Learning','Justice','Foresight'];
+const DIMS_DATA = {
+  en: ['Leadership','Reporting','Learning','Justice','Foresight'],
+  es: ['Liderazgo','Reporte','Aprendizaje','Justicia','Previsión']
+};
+const DIMS_KEYS = ['Leadership','Reporting','Learning','Justice','Foresight'];
 const DIM_ICONS = ['🛡️','📢','📘','⚖️','📡'];
 const DIM_COLORS = ['#00e5ff','#ff6b35','#ffd700','#a78bfa','#00ff88'];
 
-const PHASES = ['PRE-FLIGHT','TAXI','TAKEOFF','CRUISE','LANDING'];
-const ROUND_NAMES = [
-  {title:'Round 1: First 90 Days', sub:'Leadership Commitment', desc:'You\'ve just taken the helm as Chief Safety Officer at Pacific Winds Airlines. The board is watching, the pilots are skeptical, and your first decisions will set the tone for everything that follows. Prove that safety isn\'t just a poster on the wall.'},
-  {title:'Round 2: Building the Culture', sub:'Reporting & Just Culture', desc:'Your initial moves made waves. Now it\'s time to build the systems that turn good intentions into daily habits. How you handle mistakes, reports, and pushback will define whether people trust the system — or game it.'},
-  {title:'Round 3: Crisis Management', sub:'Learning Culture', desc:'Theory meets reality. Incidents are happening, investigations are needed, and the media is circling. A learning culture doesn\'t just respond — it evolves. Show that your airline learns from every event.'},
-  {title:'Round 4: Going Proactive', sub:'Predictive Safety', desc:'You\'ve built reactive systems. Now the question is: can you see problems BEFORE they happen? Data, technology, and foresight separate good airlines from great ones. The investment is real — and so are the stakes.'},
-  {title:'Round 5: The Test', sub:'Everything on the Line', desc:'This is it. Real crises hit, and the culture you\'ve built either holds or breaks. There are no more easy choices — only the accumulated weight of every decision you\'ve made. Your airline\'s fate hangs in the balance.'}
+function getDims(){ return DIMS_DATA[currentLang] || DIMS_DATA.en; }
+
+const PHASES_DATA = {
+  en: ['PRE-FLIGHT','TAXI','TAKEOFF','CRUISE','LANDING'],
+  es: ['PRE-VUELO','TAXI','DESPEGUE','CRUCERO','ATERRIZAJE']
+};
+function getPhases(){ return PHASES_DATA[currentLang] || PHASES_DATA.en; }
+
+const ROUND_NAMES_DATA = {
+  en: [
+    {title:'Round 1: First 90 Days', sub:'Leadership Commitment', desc:'You\'ve just taken the helm as Chief Safety Officer at Pacific Winds Airlines. The board is watching, the pilots are skeptical, and your first decisions will set the tone for everything that follows. Prove that safety isn\'t just a poster on the wall.'},
+    {title:'Round 2: Building the Culture', sub:'Reporting & Just Culture', desc:'Your initial moves made waves. Now it\'s time to build the systems that turn good intentions into daily habits. How you handle mistakes, reports, and pushback will define whether people trust the system — or game it.'},
+    {title:'Round 3: Crisis Management', sub:'Learning Culture', desc:'Theory meets reality. Incidents are happening, investigations are needed, and the media is circling. A learning culture doesn\'t just respond — it evolves. Show that your airline learns from every event.'},
+    {title:'Round 4: Going Proactive', sub:'Predictive Safety', desc:'You\'ve built reactive systems. Now the question is: can you see problems BEFORE they happen? Data, technology, and foresight separate good airlines from great ones. The investment is real — and so are the stakes.'},
+    {title:'Round 5: The Test', sub:'Everything on the Line', desc:'This is it. Real crises hit, and the culture you\'ve built either holds or breaks. There are no more easy choices — only the accumulated weight of every decision you\'ve made. Your airline\'s fate hangs in the balance.'}
+  ],
+  es: [
+    {title:'Ronda 1: Primeros 90 Días', sub:'Compromiso del Liderazgo', desc:'Acabas de asumir el mando como Director de Seguridad en Pacific Winds Airlines. La junta directiva te observa, los pilotos son escépticos, y tus primeras decisiones marcarán el tono de todo lo que sigue. Demuestra que la seguridad no es solo un póster en la pared.'},
+    {title:'Ronda 2: Construyendo la Cultura', sub:'Cultura de Reporte y Justicia', desc:'Tus primeras acciones generaron impacto. Ahora es momento de construir los sistemas que convierten las buenas intenciones en hábitos diarios. Cómo manejas los errores, los reportes y la resistencia definirá si las personas confían en el sistema — o lo evaden.'},
+    {title:'Ronda 3: Gestión de Crisis', sub:'Cultura de Aprendizaje', desc:'La teoría se encuentra con la realidad. Están ocurriendo incidentes, se necesitan investigaciones, y los medios están al acecho. Una cultura de aprendizaje no solo responde — evoluciona. Demuestra que tu aerolínea aprende de cada evento.'},
+    {title:'Ronda 4: Siendo Proactivo', sub:'Seguridad Predictiva', desc:'Has construido sistemas reactivos. Ahora la pregunta es: ¿puedes ver los problemas ANTES de que ocurran? Los datos, la tecnología y la previsión separan a las buenas aerolíneas de las excelentes. La inversión es real — y también lo que está en juego.'},
+    {title:'Ronda 5: La Prueba Final', sub:'Todo en Juego', desc:'Este es el momento. Las crisis reales llegan, y la cultura que has construido se sostiene o se quiebra. Ya no hay decisiones fáciles — solo el peso acumulado de cada decisión que has tomado. El destino de tu aerolínea pende de un hilo.'}
+  ]
+};
+function getRoundNames(){ return ROUND_NAMES_DATA[currentLang] || ROUND_NAMES_DATA.en; }
+
+const SCENARIOS_EN = [
+  // ROUND 1
+  {round:0,title:'The Fatigued Pilot',desc:'Captain Torres calls in reporting severe fatigue after back-to-back red-eye flights. But you\'re already short two crews, and canceling Flight 412 means 180 stranded passengers, a cascade of delays, and angry headlines. The ops chief says "he\'ll be fine — pilots push through this all the time."',choices:[{label:'Cancel the flight and implement emergency fatigue protocols',pts:{Leadership:10,Reporting:6,Justice:7,Learning:3,Foresight:5},quality:'best'},{label:'Delay the flight by 4 hours while you find a replacement crew',pts:{Leadership:6,Reporting:4,Justice:5,Learning:4,Foresight:4},quality:'mid'},{label:'Clear the flight — the captain is a veteran, he knows his limits',pts:{Leadership:2,Reporting:1,Justice:2,Learning:1,Foresight:1},quality:'poor'}],feedback:'The FAA and ICAO are clear: fatigue is a killer. Canceling costs money today but builds the culture that saves lives — and lawsuits — tomorrow. Every pilot watching learns whether reporting fatigue is safe or career suicide.'},
+  {round:0,title:'The Budget Axe',desc:'The board\'s quarterly review lands on your desk with a red line through 30% of the safety training budget. "Efficiencies," they call it. The CFO argues that incident rates are low, so clearly you\'re over-investing. You have 48 hours to respond before the vote.',choices:[{label:'Present data-driven case to the board showing training ROI and risk exposure',pts:{Leadership:9,Foresight:7,Learning:6,Reporting:3,Justice:3},quality:'best'},{label:'Negotiate a compromise — accept 15% cut, protect core programs',pts:{Leadership:5,Foresight:4,Learning:4,Reporting:3,Justice:3},quality:'mid'},{label:'Accept the cut — pick your battles, safety record speaks for itself',pts:{Leadership:2,Foresight:1,Learning:1,Reporting:2,Justice:2},quality:'poor'}],feedback:'Low incident rates don\'t mean low risk — they often mean unreported events. Organizations that cut safety budgets during "good times" are statistically more likely to have major events within 18 months. Your willingness to challenge leadership IS leadership.'},
+  {round:0,title:'The Anonymous Tip',desc:'An anonymous note appears under your door: "Check the night shift maintenance logs for hangar 3. They\'re signing off inspections they never did." You pull the logs — and the signatures look legitimate. But the night shift supervisor is the CEO\'s brother-in-law.',choices:[{label:'Launch a formal investigation with an independent safety team',pts:{Leadership:9,Justice:9,Learning:5,Reporting:6,Foresight:4},quality:'best'},{label:'Investigate quietly yourself — review the work, check the aircraft',pts:{Leadership:5,Justice:5,Learning:4,Reporting:3,Foresight:3},quality:'mid'},{label:'Mention it casually to the maintenance director and let them handle it',pts:{Leadership:2,Justice:1,Learning:2,Reporting:2,Foresight:1},quality:'poor'}],feedback:'Anonymous tips are the canary in the coal mine. The fact someone was too afraid to use official channels tells you something about your culture. A formal investigation — regardless of who\'s involved — sends a message louder than any safety poster.'},
+  {round:0,title:'The Green Light Lie',desc:'Investor day is tomorrow. The CEO pulls you aside: "The safety dashboard shows two amber indicators. I need you to present everything as green. It\'s not lying — those ambers are borderline, and we can\'t spook the investors right before the funding round."',choices:[{label:'Refuse. Present the real data with context and a clear remediation plan',pts:{Leadership:10,Justice:8,Reporting:7,Learning:4,Foresight:5},quality:'best'},{label:'Show green overall but include a "monitoring items" footnote for the ambers',pts:{Leadership:5,Justice:4,Reporting:4,Learning:3,Foresight:3},quality:'mid'},{label:'Present as green — the CEO knows the business, those ambers are marginal anyway',pts:{Leadership:1,Justice:1,Reporting:1,Learning:1,Foresight:1},quality:'poor'}],feedback:'This is the defining moment of a safety leader\'s career. Presenting false safety data to investors isn\'t just ethically wrong — it\'s potentially illegal and sets a precedent that truth is negotiable. The best organizations make transparency a competitive advantage, not a liability.'},
+  // ROUND 2
+  {round:1,title:'The Honest Mechanic',desc:'Mechanic Rivera approaches your office, visibly nervous. She cross-threaded a fuel line connector during a routine check and caught it before the aircraft left the hangar. No one else saw it. She fixed it. She could have stayed silent — but she didn\'t. The maintenance union rep is watching to see what happens.',choices:[{label:'Thank her publicly, use as a teaching case, review the connector design',pts:{Justice:10,Reporting:10,Learning:7,Leadership:6,Foresight:4},quality:'best'},{label:'Thank her privately, log the event, no further action needed',pts:{Justice:5,Reporting:5,Learning:3,Leadership:3,Foresight:2},quality:'mid'},{label:'Note the error in her file — accountability matters, even for self-reports',pts:{Justice:1,Reporting:1,Learning:1,Leadership:2,Foresight:1},quality:'poor'}],feedback:'This is the moment that defines your reporting culture. If Rivera gets punished, no one will ever self-report again. If she\'s celebrated, you\'ll get a flood of honest reports that let you find problems before they find passengers. The connector design review is the bonus — learning from the systemic issue.'},
+  {round:1,title:'The Cowboy Captain',desc:'Captain Singh deviated from standard approach procedures during gusty crosswinds, using an unconventional technique he learned in the military. The landing was smooth. Passengers applauded. But your flight data monitoring flagged the deviation. The union says he\'s a hero. The training department says he\'s a liability.',choices:[{label:'Non-punitive review: understand WHY, evaluate if procedures need updating',pts:{Justice:9,Learning:10,Reporting:5,Leadership:5,Foresight:6},quality:'best'},{label:'Formal counseling — acknowledge skill but reinforce SOP compliance',pts:{Justice:5,Learning:4,Reporting:4,Leadership:5,Foresight:3},quality:'mid'},{label:'Suspend him from flying pending investigation — rules are rules',pts:{Justice:2,Learning:2,Reporting:2,Leadership:4,Foresight:2},quality:'poor'}],feedback:'Just Culture distinguishes between human error, at-risk behavior, and reckless behavior. Singh\'s deviation may reveal that your SOPs don\'t cover real-world conditions well enough. The best outcome: updated procedures that capture experienced knowledge AND maintain discipline.'},
+  {round:1,title:'The Silence Problem',desc:'Your quarterly safety report shows near-miss reports are at an all-time low. The board is thrilled: "Proof our safety program is working!" But you know that in a mature safety culture, MORE near-miss reports typically means BETTER reporting — not fewer near-misses. Something isn\'t right.',choices:[{label:'Launch anonymous safety perception survey + reporting incentive program',pts:{Reporting:10,Learning:7,Justice:6,Leadership:6,Foresight:5},quality:'best'},{label:'Meet with line managers to discuss potential barriers to reporting',pts:{Reporting:6,Learning:5,Justice:4,Leadership:4,Foresight:3},quality:'mid'},{label:'Accept the positive trend — no need to look for problems that aren\'t there',pts:{Reporting:1,Learning:1,Justice:2,Leadership:2,Foresight:1},quality:'poor'}],feedback:'The most dangerous number in aviation safety is zero. Zero near-miss reports doesn\'t mean zero near-misses — it means people aren\'t talking. The best airlines see INCREASING near-miss reports as a positive indicator: it means the culture is healthy enough for honesty.'},
+  {round:1,title:'The Union Standoff',desc:'You\'re rolling out a new digital safety reporting system — real-time, GPS-tagged, with analytics. The pilots\' union is pushing back hard: "This is surveillance disguised as safety. We won\'t participate." They threaten a work slowdown if you force it.',choices:[{label:'Pause rollout, form joint union-management design committee, co-create the system',pts:{Justice:8,Reporting:8,Leadership:7,Learning:5,Foresight:5},quality:'best'},{label:'Compromise: remove GPS tagging, keep anonymous options, proceed with launch',pts:{Justice:5,Reporting:6,Leadership:5,Learning:3,Foresight:4},quality:'mid'},{label:'Push through — the system meets regulatory requirements, union will adapt',pts:{Justice:2,Reporting:2,Leadership:3,Learning:2,Foresight:3},quality:'poor'}],feedback:'The best reporting systems in aviation were co-designed with the people who use them. NASA\'s ASRS, the gold standard, succeeded because pilots trusted it. Collaboration isn\'t weakness — it\'s how you build systems people actually use instead of systems they work around.'},
+  // ROUND 3
+  {round:2,title:'The Bird Strike',desc:'Flight 891 suffers a bird strike on approach, damaging the left engine cowling. The aircraft lands safely. Maintenance can patch the cowling and have the aircraft back in service in 6 hours. But you notice this is the third bird strike at this airport in two months, and the airline\'s wildlife management coordination is... nonexistent.',choices:[{label:'Full investigation: wildlife patterns, approach paths, airport coordination, fleet review',pts:{Learning:10,Foresight:8,Leadership:6,Reporting:5,Justice:3},quality:'best'},{label:'Repair the aircraft, file the bird strike report, flag the pattern for next quarter\'s review',pts:{Learning:5,Foresight:4,Leadership:4,Reporting:4,Justice:3},quality:'mid'},{label:'Standard repair and report — bird strikes happen, that\'s what engines are built for',pts:{Learning:2,Foresight:1,Leadership:2,Reporting:3,Justice:2},quality:'poor'}],feedback:'Bird strikes cause over $1.2 billion in aviation damage annually. The pattern of three strikes at one airport is a screaming signal. A full investigation isn\'t about one dented cowling — it\'s about the wildlife management gaps that could lead to a Sully-type event.'},
+  {round:2,title:'The Competitor\'s Crash',desc:'A competitor airline has a runway overrun incident at an airport you both serve. No fatalities, but the investigation points to inadequate crew training for contaminated runway operations. Your airline uses the same runway, similar aircraft types, and... you haven\'t updated your contaminated runway training in 3 years.',choices:[{label:'Immediate proactive review of your own training, ops, and procedures for that airport',pts:{Learning:10,Foresight:9,Leadership:7,Reporting:4,Justice:3},quality:'best'},{label:'Monitor the official investigation and update your procedures once findings are published',pts:{Learning:5,Foresight:4,Leadership:4,Reporting:3,Justice:3},quality:'mid'},{label:'Different airline, different culture — your crews are well-trained, no action needed',pts:{Learning:1,Foresight:1,Leadership:2,Reporting:2,Justice:2},quality:'poor'}],feedback:'Learning from others\' mistakes is orders of magnitude cheaper than learning from your own. The best safety cultures don\'t wait for official reports — they ask "could this happen to us?" the same day. Waiting for the final report means waiting 12-18 months while your crews fly the same risks.'},
+  {round:2,title:'The Training Gap',desc:'Your investigation into the bird strike pattern reveals something bigger: the root cause isn\'t birds — it\'s that your crew resource management training hasn\'t been updated since 2019. Pilots are making good individual decisions but poor team decisions under stress. Overhauling the program would cost $1.8M and ground crews for recurrent training for 6 weeks.',choices:[{label:'Full CRM training overhaul — phase it across 6 months to minimize disruption',pts:{Learning:10,Leadership:8,Foresight:7,Justice:4,Reporting:4},quality:'best'},{label:'Update the critical modules, keep the core program, targeted refreshers only',pts:{Learning:5,Leadership:5,Foresight:4,Justice:3,Reporting:3},quality:'mid'},{label:'The current CRM program passed the last audit — schedule a review for next fiscal year',pts:{Learning:2,Leadership:2,Foresight:1,Justice:2,Reporting:2},quality:'poor'}],feedback:'CRM failures are a factor in over 70% of aviation accidents. Passing an audit means meeting minimum standards — not being safe. The phased overhaul approach is smart: it shows leadership commitment while managing operational reality. Safety investment is not an expense — it\'s insurance.'},
+  {round:2,title:'The Media Leak',desc:'A local journalist publishes a story: "AIRLINE INSIDERS SAY MAINTENANCE CONCERNS IGNORED." It\'s based on fragments of internal reports taken out of context. The story is mostly wrong, but not entirely. Your PR team wants to deny everything. Your legal team wants silence. The maintenance team wants to speak up.',choices:[{label:'Transparent response: acknowledge the concerns, share what you\'re doing, invite dialogue',pts:{Learning:7,Leadership:9,Justice:8,Reporting:7,Foresight:5},quality:'best'},{label:'Measured statement: "We take safety seriously and are reviewing the claims"',pts:{Learning:4,Leadership:5,Justice:5,Reporting:4,Foresight:3},quality:'mid'},{label:'No comment — engaging validates the story and creates legal exposure',pts:{Learning:2,Leadership:2,Justice:2,Reporting:1,Foresight:2},quality:'poor'}],feedback:'Transparency is terrifying and almost always the right move. Airlines that stonewall media lose public trust AND employee trust simultaneously. Your maintenance team wanting to speak up is a GOOD sign — they believe in what you\'re building. Silence tells them their voice doesn\'t matter.'},
+  // ROUND 4
+  {round:3,title:'The Algorithm\'s Warning',desc:'Your new AI-powered flight data analytics system flags an unusual pattern: a subtle but consistent deviation in engine performance parameters across 12 aircraft during high-altitude cruise. The pattern doesn\'t match any known failure mode. Investigating means pulling all 12 aircraft for inspection — $3.2M in lost revenue and massive schedule disruption.',choices:[{label:'Ground the 12 aircraft for phased inspection, brief the manufacturer and regulator',pts:{Foresight:10,Leadership:9,Learning:7,Reporting:6,Justice:4},quality:'best'},{label:'Inspect 3 aircraft from the sample, continue monitoring the rest closely',pts:{Foresight:6,Leadership:5,Learning:5,Reporting:4,Justice:3},quality:'mid'},{label:'Continue monitoring — no known failure mode, no regulatory requirement to act',pts:{Foresight:2,Leadership:2,Learning:2,Reporting:2,Justice:2},quality:'poor'}],feedback:'Unknown patterns are the most dangerous kind. Every major accident investigation includes the line "there were precursor signals." The $3.2M feels enormous — until you compare it to the cost of a hull loss ($150M+), lives, and the airline\'s existence. Proactive safety IS the business case.'},
+  {round:3,title:'The Veteran\'s Resistance',desc:'Captain Hawkins, 28 years of experience and the pilots\' informal leader, refuses to use the new Fatigue Risk Management app. "I\'ve been flying before apps existed. I know when I\'m tired." Other senior pilots are following his lead. Your younger pilots are caught in the middle.',choices:[{label:'Invite Hawkins to co-lead the rollout, incorporate veteran knowledge into the tool',pts:{Foresight:8,Justice:7,Leadership:7,Learning:6,Reporting:5},quality:'best'},{label:'Make it mandatory with a grace period, offer one-on-one training sessions',pts:{Foresight:5,Justice:4,Leadership:5,Learning:4,Reporting:3},quality:'mid'},{label:'Make it optional for captains with 20+ years experience — respect earns compliance',pts:{Foresight:2,Justice:3,Leadership:3,Learning:2,Reporting:2},quality:'poor'}],feedback:'Resistance to new safety technology is almost never about the technology — it\'s about respect and identity. Hawkins has 28 years of pattern recognition that no app can match. By making him a co-leader, you capture his expertise AND get buy-in. The worst move is creating a two-tier system where experience exempts you from safety tools.'},
+  {round:3,title:'The Seasonal Risk',desc:'Your data science team presents compelling evidence: there\'s a 340% increase in turbulence-related incidents during monsoon season on your Southeast Asian routes. Preemptive measures — enhanced weather radar, additional crew training, route alternatives, and passenger briefing updates — would cost $2M. The board says "we\'ve flown these routes for 15 years without a major incident."',choices:[{label:'Invest the $2M — present the data, make the case, implement before monsoon season',pts:{Foresight:10,Leadership:8,Learning:6,Reporting:4,Justice:4},quality:'best'},{label:'Implement the low-cost measures (briefings, route options) and defer the expensive ones',pts:{Foresight:5,Leadership:5,Learning:4,Reporting:3,Justice:3},quality:'mid'},{label:'15 years of safe operations is the data — monsoon flying is a known risk we manage well',pts:{Foresight:1,Leadership:2,Learning:1,Reporting:2,Justice:2},quality:'poor'}],feedback:'"We\'ve always done it this way" is the most dangerous sentence in aviation. The 340% increase is a statistical fact, not an opinion. Surviving 15 years of monsoon flying doesn\'t mean you\'re safe — it means you\'ve been lucky. Luck is not a safety management strategy.'},
+  {round:3,title:'The Board\'s Panic',desc:'A major competitor has a fatal accident. Within hours, your board chair is on the phone: "Spend whatever it takes — new simulators, more inspectors, triple the safety budget. I don\'t care about the cost, just make sure it doesn\'t happen to us." The instinct is understandable, but reactive spending without strategy wastes resources and creates false confidence.',choices:[{label:'Present a measured response: targeted review of relevant risks + strategic investment roadmap',pts:{Foresight:9,Leadership:9,Learning:7,Reporting:4,Justice:4},quality:'best'},{label:'Accept the budget increase, prioritize the most critical upgrades, bank the rest',pts:{Foresight:6,Leadership:6,Learning:5,Reporting:3,Justice:3},quality:'mid'},{label:'Take the money and run — buy everything on the safety wishlist while the checkbook is open',pts:{Foresight:3,Leadership:3,Learning:3,Reporting:2,Justice:2},quality:'poor'}],feedback:'Panic spending after an industry accident is a well-known pattern — and it rarely improves safety. Money spent without analysis goes to the wrong places. The mature response: use the moment to secure long-term investment, but direct it with data. A strategic roadmap outlasts the board\'s attention span.'},
+  // ROUND 5
+  {round:4,title:'Engine Failure on Takeoff',desc:'Flight 227, fully loaded, experiences catastrophic engine failure at V1 during takeoff from a short runway in mountainous terrain. This is the nightmare scenario. The crew has seconds to respond. But here\'s the thing: their response quality is determined by the CULTURE you\'ve built. Strong CRM training means coordinated crew response. Healthy reporting means they\'ve practiced this. Just culture means they trust each other.',choices:[{label:'Your culture delivers: crew executes flawlessly, passengers safe, incident becomes a case study in excellence',pts:{Leadership:8,Learning:8,Justice:7,Reporting:7,Foresight:7},quality:'best'},{label:'Crew performs adequately — they follow procedures but communication breaks down briefly under stress',pts:{Leadership:5,Learning:5,Justice:4,Reporting:4,Foresight:4},quality:'mid'},{label:'Crew hesitates — captain overrides first officer, near-loss of control before recovery',pts:{Leadership:2,Learning:2,Justice:2,Reporting:2,Foresight:2},quality:'poor'}],feedback:'This scenario\'s outcome was already determined by every decision you\'ve made. CRM training investment, fatigue management, reporting culture — they all converge in the 11 seconds between engine failure and decision. Culture isn\'t what you say in boardrooms. It\'s what your crew does at V1.'},
+  {round:4,title:'The Whistleblower',desc:'A former employee goes to national media with internal documents alleging "systematic safety shortcuts." Some allegations are outdated issues you\'ve already fixed. Some are exaggerated. But two are legitimate concerns you\'re currently addressing. The story airs tonight. Your just culture — or lack thereof — determines what happens next.',choices:[{label:'Get ahead of it: press conference acknowledging the valid concerns, showing the fixes, inviting regulators',pts:{Justice:9,Leadership:9,Reporting:7,Learning:6,Foresight:5},quality:'best'},{label:'Detailed written response addressing each point factually, share with media and regulator simultaneously',pts:{Justice:6,Leadership:6,Reporting:5,Learning:5,Foresight:4},quality:'mid'},{label:'Threaten legal action against the whistleblower for breach of confidentiality',pts:{Justice:1,Leadership:1,Reporting:1,Learning:1,Foresight:1},quality:'poor'}],feedback:'How you respond to whistleblowers defines your culture more than any policy document. Legal threats guarantee two things: more whistleblowers go to media instead of management, and every employee learns that speaking up is dangerous. The transparent approach is harder but infinitely more effective long-term.'},
+  {round:4,title:'The Surprise Audit',desc:'The aviation authority announces an unscheduled comprehensive safety audit starting Monday. You have the weekend to prepare. But in a truly mature safety culture, you shouldn\'t NEED to prepare — your daily operations should BE the standard. Your systems and documentation are either living tools or dusty binders.',choices:[{label:'Business as usual — your systems are current, your documentation is live, your people are confident',pts:{Reporting:8,Leadership:8,Learning:7,Foresight:8,Justice:6},quality:'best'},{label:'Quick review of documentation, brief department heads, ensure reports are filed and current',pts:{Reporting:5,Leadership:5,Learning:5,Foresight:5,Justice:4},quality:'mid'},{label:'Weekend scramble — update logs, coach staff on answers, ensure everything looks compliant',pts:{Reporting:2,Leadership:2,Learning:2,Foresight:2,Justice:2},quality:'poor'}],feedback:'If you need to "prepare" for a safety audit, your safety management system isn\'t a system — it\'s a performance. The highest-maturity organizations welcome audits because they\'re opportunities for external validation, not threats to be survived. Your daily standard IS your audit standard.'},
+  {round:4,title:'The Perfect Storm',desc:'A major weather system is developing — potential category 4 hurricane affecting three of your hub airports over 72 hours. You have to decide NOW: preemptive cancellations and repositioning ($8M+ cost), or wait for official weather service advisories and react. Your predictive systems, your crew fatigue management, your communication channels — everything you\'ve built is being tested at once.',choices:[{label:'Activate full contingency: preemptive cancellations, crew repositioning, passenger rebooking, partner coordination',pts:{Foresight:10,Leadership:10,Learning:6,Reporting:6,Justice:6},quality:'best'},{label:'Partial activation: cancel highest-risk flights, monitor the rest, prepare for rapid scaling',pts:{Foresight:6,Leadership:6,Learning:4,Reporting:4,Justice:4},quality:'mid'},{label:'Wait for official advisories — acting too early wastes money and the storm might turn',pts:{Foresight:2,Leadership:2,Learning:2,Reporting:2,Justice:2},quality:'poor'}],feedback:'This is where proactive safety culture saves lives and money. Airlines that activate early have lower total costs (rebooking is cheaper than chaos), zero passenger safety incidents, and faster recovery. Waiting for official advisories means competing with every other airline for the same resources at the last minute. Foresight isn\'t about predicting the future — it\'s about being ready for it.'}
 ];
 
-const SCENARIOS = [
-  // ── ROUND 1: Leadership ──
-  {
-    round:0, title:'The Fatigued Pilot',
-    desc:'Captain Torres calls in reporting severe fatigue after back-to-back red-eye flights. But you\'re already short two crews, and canceling Flight 412 means 180 stranded passengers, a cascade of delays, and angry headlines. The ops chief says "he\'ll be fine — pilots push through this all the time."',
-    choices:[
-      {label:'Cancel the flight and implement emergency fatigue protocols', pts:{Leadership:10,Reporting:6,Justice:7,Learning:3,Foresight:5}, quality:'best'},
-      {label:'Delay the flight by 4 hours while you find a replacement crew', pts:{Leadership:6,Reporting:4,Justice:5,Learning:4,Foresight:4}, quality:'mid'},
-      {label:'Clear the flight — the captain is a veteran, he knows his limits', pts:{Leadership:2,Reporting:1,Justice:2,Learning:1,Foresight:1}, quality:'poor'}
-    ],
-    feedback:'The FAA and ICAO are clear: fatigue is a killer. Canceling costs money today but builds the culture that saves lives — and lawsuits — tomorrow. Every pilot watching learns whether reporting fatigue is safe or career suicide.'
-  },
-  {
-    round:0, title:'The Budget Axe',
-    desc:'The board\'s quarterly review lands on your desk with a red line through 30% of the safety training budget. "Efficiencies," they call it. The CFO argues that incident rates are low, so clearly you\'re over-investing. You have 48 hours to respond before the vote.',
-    choices:[
-      {label:'Present data-driven case to the board showing training ROI and risk exposure', pts:{Leadership:9,Foresight:7,Learning:6,Reporting:3,Justice:3}, quality:'best'},
-      {label:'Negotiate a compromise — accept 15% cut, protect core programs', pts:{Leadership:5,Foresight:4,Learning:4,Reporting:3,Justice:3}, quality:'mid'},
-      {label:'Accept the cut — pick your battles, safety record speaks for itself', pts:{Leadership:2,Foresight:1,Learning:1,Reporting:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'Low incident rates don\'t mean low risk — they often mean unreported events. Organizations that cut safety budgets during "good times" are statistically more likely to have major events within 18 months. Your willingness to challenge leadership IS leadership.'
-  },
-  {
-    round:0, title:'The Anonymous Tip',
-    desc:'An anonymous note appears under your door: "Check the night shift maintenance logs for hangar 3. They\'re signing off inspections they never did." You pull the logs — and the signatures look legitimate. But the night shift supervisor is the CEO\'s brother-in-law.',
-    choices:[
-      {label:'Launch a formal investigation with an independent safety team', pts:{Leadership:9,Justice:9,Learning:5,Reporting:6,Foresight:4}, quality:'best'},
-      {label:'Investigate quietly yourself — review the work, check the aircraft', pts:{Leadership:5,Justice:5,Learning:4,Reporting:3,Foresight:3}, quality:'mid'},
-      {label:'Mention it casually to the maintenance director and let them handle it', pts:{Leadership:2,Justice:1,Learning:2,Reporting:2,Foresight:1}, quality:'poor'}
-    ],
-    feedback:'Anonymous tips are the canary in the coal mine. The fact someone was too afraid to use official channels tells you something about your culture. A formal investigation — regardless of who\'s involved — sends a message louder than any safety poster.'
-  },
-  {
-    round:0, title:'The Green Light Lie',
-    desc:'Investor day is tomorrow. The CEO pulls you aside: "The safety dashboard shows two amber indicators. I need you to present everything as green. It\'s not lying — those ambers are borderline, and we can\'t spook the investors right before the funding round."',
-    choices:[
-      {label:'Refuse. Present the real data with context and a clear remediation plan', pts:{Leadership:10,Justice:8,Reporting:7,Learning:4,Foresight:5}, quality:'best'},
-      {label:'Show green overall but include a "monitoring items" footnote for the ambers', pts:{Leadership:5,Justice:4,Reporting:4,Learning:3,Foresight:3}, quality:'mid'},
-      {label:'Present as green — the CEO knows the business, those ambers are marginal anyway', pts:{Leadership:1,Justice:1,Reporting:1,Learning:1,Foresight:1}, quality:'poor'}
-    ],
-    feedback:'This is the defining moment of a safety leader\'s career. Presenting false safety data to investors isn\'t just ethically wrong — it\'s potentially illegal and sets a precedent that truth is negotiable. The best organizations make transparency a competitive advantage, not a liability.'
-  },
+const SCENARIOS_ES = [
+  // RONDA 1
+  {round:0,title:'El Piloto Fatigado',desc:'El Capitán Torres llama reportando fatiga severa después de vuelos nocturnos consecutivos. Pero ya te faltan dos tripulaciones, y cancelar el Vuelo 412 significa 180 pasajeros varados, una cascada de retrasos y titulares negativos. El jefe de operaciones dice "estará bien — los pilotos aguantan esto todo el tiempo."',choices:[{label:'Cancelar el vuelo e implementar protocolos de emergencia por fatiga',pts:{Leadership:10,Reporting:6,Justice:7,Learning:3,Foresight:5},quality:'best'},{label:'Retrasar el vuelo 4 horas mientras encuentras una tripulación de reemplazo',pts:{Leadership:6,Reporting:4,Justice:5,Learning:4,Foresight:4},quality:'mid'},{label:'Autorizar el vuelo — el capitán es veterano, conoce sus límites',pts:{Leadership:2,Reporting:1,Justice:2,Learning:1,Foresight:1},quality:'poor'}],feedback:'La FAA y la OACI son claras: la fatiga mata. Cancelar cuesta dinero hoy pero construye la cultura que salva vidas — y demandas — mañana. Cada piloto que observa aprende si reportar fatiga es seguro o un suicidio profesional.'},
+  {round:0,title:'El Recorte Presupuestal',desc:'La revisión trimestral de la junta llega a tu escritorio con una línea roja sobre el 30% del presupuesto de capacitación en seguridad. "Eficiencias," lo llaman. El Director Financiero argumenta que las tasas de incidentes son bajas, así que claramente estás sobre-invirtiendo. Tienes 48 horas para responder antes de la votación.',choices:[{label:'Presentar un caso basado en datos a la junta mostrando el ROI de la capacitación y la exposición al riesgo',pts:{Leadership:9,Foresight:7,Learning:6,Reporting:3,Justice:3},quality:'best'},{label:'Negociar un compromiso — aceptar 15% de recorte, proteger los programas esenciales',pts:{Leadership:5,Foresight:4,Learning:4,Reporting:3,Justice:3},quality:'mid'},{label:'Aceptar el recorte — elige tus batallas, el historial de seguridad habla por sí solo',pts:{Leadership:2,Foresight:1,Learning:1,Reporting:2,Justice:2},quality:'poor'}],feedback:'Tasas bajas de incidentes no significan bajo riesgo — frecuentemente significan eventos no reportados. Las organizaciones que recortan presupuestos de seguridad durante "buenos tiempos" tienen estadísticamente más probabilidades de tener eventos mayores en 18 meses. Tu disposición a desafiar al liderazgo ES liderazgo.'},
+  {round:0,title:'El Soplo Anónimo',desc:'Una nota anónima aparece bajo tu puerta: "Revisa los registros de mantenimiento del turno nocturno del hangar 3. Están firmando inspecciones que nunca hicieron." Revisas los registros — y las firmas parecen legítimas. Pero el supervisor del turno nocturno es el cuñado del CEO.',choices:[{label:'Lanzar una investigación formal con un equipo de seguridad independiente',pts:{Leadership:9,Justice:9,Learning:5,Reporting:6,Foresight:4},quality:'best'},{label:'Investigar discretamente tú mismo — revisar el trabajo, verificar las aeronaves',pts:{Leadership:5,Justice:5,Learning:4,Reporting:3,Foresight:3},quality:'mid'},{label:'Mencionarlo casualmente al director de mantenimiento y dejar que ellos lo manejen',pts:{Leadership:2,Justice:1,Learning:2,Reporting:2,Foresight:1},quality:'poor'}],feedback:'Los soplos anónimos son el canario en la mina de carbón. El hecho de que alguien tuviera miedo de usar canales oficiales te dice algo sobre tu cultura. Una investigación formal — sin importar quién esté involucrado — envía un mensaje más fuerte que cualquier póster de seguridad.'},
+  {round:0,title:'La Mentira de la Luz Verde',desc:'El día de inversores es mañana. El CEO te lleva aparte: "El tablero de seguridad muestra dos indicadores en ámbar. Necesito que presentes todo en verde. No es mentir — esos ámbares son limítrofes, y no podemos asustar a los inversores justo antes de la ronda de financiamiento."',choices:[{label:'Rechazar. Presentar los datos reales con contexto y un plan claro de remediación',pts:{Leadership:10,Justice:8,Reporting:7,Learning:4,Foresight:5},quality:'best'},{label:'Mostrar verde en general pero incluir una nota al pie de "elementos en monitoreo" para los ámbares',pts:{Leadership:5,Justice:4,Reporting:4,Learning:3,Foresight:3},quality:'mid'},{label:'Presentar en verde — el CEO conoce el negocio, esos ámbares son marginales de todas formas',pts:{Leadership:1,Justice:1,Reporting:1,Learning:1,Foresight:1},quality:'poor'}],feedback:'Este es el momento definitorio en la carrera de un líder de seguridad. Presentar datos falsos de seguridad a inversores no solo es éticamente incorrecto — es potencialmente ilegal y establece el precedente de que la verdad es negociable. Las mejores organizaciones hacen de la transparencia una ventaja competitiva, no una responsabilidad.'},
+  // RONDA 2
+  {round:1,title:'La Mecánica Honesta',desc:'La mecánica Rivera se acerca a tu oficina, visiblemente nerviosa. Cruzó las roscas de un conector de línea de combustible durante una revisión rutinaria y lo detectó antes de que la aeronave saliera del hangar. Nadie más lo vio. Ella lo reparó. Pudo haberse quedado callada — pero no lo hizo. El representante sindical de mantenimiento está observando qué sucede.',choices:[{label:'Agradecerle públicamente, usar como caso de enseñanza, revisar el diseño del conector',pts:{Justice:10,Reporting:10,Learning:7,Leadership:6,Foresight:4},quality:'best'},{label:'Agradecerle en privado, registrar el evento, no se necesita más acción',pts:{Justice:5,Reporting:5,Learning:3,Leadership:3,Foresight:2},quality:'mid'},{label:'Registrar el error en su expediente — la rendición de cuentas importa, incluso para auto-reportes',pts:{Justice:1,Reporting:1,Learning:1,Leadership:2,Foresight:1},quality:'poor'}],feedback:'Este es el momento que define tu cultura de reporte. Si Rivera es castigada, nadie volverá a auto-reportar. Si es celebrada, recibirás una avalancha de reportes honestos que te permitirán encontrar problemas antes de que encuentren a los pasajeros. La revisión del diseño del conector es el bono — aprender del problema sistémico.'},
+  {round:1,title:'El Capitán Vaquero',desc:'El Capitán Singh se desvió de los procedimientos estándar de aproximación durante vientos cruzados con ráfagas, usando una técnica no convencional que aprendió en el ejército. El aterrizaje fue suave. Los pasajeros aplaudieron. Pero tu monitoreo de datos de vuelo marcó la desviación. El sindicato dice que es un héroe. El departamento de capacitación dice que es un riesgo.',choices:[{label:'Revisión no punitiva: entender POR QUÉ, evaluar si los procedimientos necesitan actualización',pts:{Justice:9,Learning:10,Reporting:5,Leadership:5,Foresight:6},quality:'best'},{label:'Asesoramiento formal — reconocer la habilidad pero reforzar el cumplimiento de los SOP',pts:{Justice:5,Learning:4,Reporting:4,Leadership:5,Foresight:3},quality:'mid'},{label:'Suspenderlo de vuelo pendiente de investigación — las reglas son reglas',pts:{Justice:2,Learning:2,Reporting:2,Leadership:4,Foresight:2},quality:'poor'}],feedback:'La Cultura Justa distingue entre error humano, comportamiento en riesgo y comportamiento imprudente. La desviación de Singh puede revelar que tus SOPs no cubren las condiciones del mundo real suficientemente. El mejor resultado: procedimientos actualizados que capturan conocimiento experimentado Y mantienen la disciplina.'},
+  {round:1,title:'El Problema del Silencio',desc:'Tu informe trimestral de seguridad muestra que los reportes de casi-incidentes están en su punto más bajo. La junta está encantada: "¡Prueba de que nuestro programa de seguridad funciona!" Pero tú sabes que en una cultura de seguridad madura, MÁS reportes de casi-incidentes típicamente significan MEJOR reporte — no menos casi-incidentes. Algo no está bien.',choices:[{label:'Lanzar encuesta anónima de percepción de seguridad + programa de incentivos de reporte',pts:{Reporting:10,Learning:7,Justice:6,Leadership:6,Foresight:5},quality:'best'},{label:'Reunirse con los gerentes de línea para discutir posibles barreras al reporte',pts:{Reporting:6,Learning:5,Justice:4,Leadership:4,Foresight:3},quality:'mid'},{label:'Aceptar la tendencia positiva — no hay necesidad de buscar problemas que no están ahí',pts:{Reporting:1,Learning:1,Justice:2,Leadership:2,Foresight:1},quality:'poor'}],feedback:'El número más peligroso en seguridad aérea es cero. Cero reportes de casi-incidentes no significa cero casi-incidentes — significa que la gente no está hablando. Las mejores aerolíneas ven los reportes CRECIENTES de casi-incidentes como un indicador positivo: significa que la cultura es lo suficientemente saludable para la honestidad.'},
+  {round:1,title:'El Enfrentamiento Sindical',desc:'Estás implementando un nuevo sistema digital de reporte de seguridad — en tiempo real, con GPS, con analítica. El sindicato de pilotos se resiste fuertemente: "Esto es vigilancia disfrazada de seguridad. No participaremos." Amenazan con una reducción laboral si lo impones.',choices:[{label:'Pausar la implementación, formar un comité conjunto sindicato-dirección, co-crear el sistema',pts:{Justice:8,Reporting:8,Leadership:7,Learning:5,Foresight:5},quality:'best'},{label:'Compromiso: eliminar el etiquetado GPS, mantener opciones anónimas, proceder con el lanzamiento',pts:{Justice:5,Reporting:6,Leadership:5,Learning:3,Foresight:4},quality:'mid'},{label:'Seguir adelante — el sistema cumple los requisitos regulatorios, el sindicato se adaptará',pts:{Justice:2,Reporting:2,Leadership:3,Learning:2,Foresight:3},quality:'poor'}],feedback:'Los mejores sistemas de reporte en aviación fueron co-diseñados con las personas que los usan. El ASRS de la NASA, el estándar de oro, tuvo éxito porque los pilotos confiaban en él. La colaboración no es debilidad — es cómo construyes sistemas que la gente realmente usa en lugar de sistemas que evaden.'},
+  // RONDA 3
+  {round:2,title:'El Impacto de Ave',desc:'El Vuelo 891 sufre un impacto de ave en la aproximación, dañando la cubierta del motor izquierdo. La aeronave aterriza de forma segura. Mantenimiento puede parchar la cubierta y tener la aeronave de vuelta en servicio en 6 horas. Pero notas que este es el tercer impacto de ave en este aeropuerto en dos meses, y la coordinación de gestión de fauna de la aerolínea es... inexistente.',choices:[{label:'Investigación completa: patrones de fauna, rutas de aproximación, coordinación aeroportuaria, revisión de flota',pts:{Learning:10,Foresight:8,Leadership:6,Reporting:5,Justice:3},quality:'best'},{label:'Reparar la aeronave, presentar el reporte de impacto de ave, marcar el patrón para revisión del próximo trimestre',pts:{Learning:5,Foresight:4,Leadership:4,Reporting:4,Justice:3},quality:'mid'},{label:'Reparación y reporte estándar — los impactos de ave ocurren, para eso están diseñados los motores',pts:{Learning:2,Foresight:1,Leadership:2,Reporting:3,Justice:2},quality:'poor'}],feedback:'Los impactos de ave causan más de $1.2 mil millones en daños a la aviación anualmente. El patrón de tres impactos en un aeropuerto es una señal alarmante. Una investigación completa no se trata de una cubierta abollada — se trata de las brechas en gestión de fauna que podrían llevar a un evento tipo Sully.'},
+  {round:2,title:'El Accidente del Competidor',desc:'Una aerolínea competidora tiene un incidente de excursión de pista en un aeropuerto que ambos sirven. Sin fatalidades, pero la investigación apunta a capacitación inadecuada de la tripulación para operaciones en pista contaminada. Tu aerolínea usa la misma pista, tipos de aeronaves similares, y... no has actualizado tu capacitación de pista contaminada en 3 años.',choices:[{label:'Revisión proactiva inmediata de tu propia capacitación, operaciones y procedimientos para ese aeropuerto',pts:{Learning:10,Foresight:9,Leadership:7,Reporting:4,Justice:3},quality:'best'},{label:'Monitorear la investigación oficial y actualizar tus procedimientos una vez publicados los hallazgos',pts:{Learning:5,Foresight:4,Leadership:4,Reporting:3,Justice:3},quality:'mid'},{label:'Diferente aerolínea, diferente cultura — tus tripulaciones están bien entrenadas, no se necesita acción',pts:{Learning:1,Foresight:1,Leadership:2,Reporting:2,Justice:2},quality:'poor'}],feedback:'Aprender de los errores de otros es órdenes de magnitud más barato que aprender de los propios. Las mejores culturas de seguridad no esperan reportes oficiales — preguntan "¿podría pasarnos esto a nosotros?" el mismo día. Esperar el reporte final significa esperar 12-18 meses mientras tus tripulaciones vuelan los mismos riesgos.'},
+  {round:2,title:'La Brecha de Capacitación',desc:'Tu investigación del patrón de impacto de aves revela algo más grande: la causa raíz no son las aves — es que tu capacitación en gestión de recursos de cabina no se ha actualizado desde 2019. Los pilotos toman buenas decisiones individuales pero malas decisiones de equipo bajo estrés. Renovar el programa costaría $1.8M y dejaría a las tripulaciones en tierra para capacitación recurrente por 6 semanas.',choices:[{label:'Renovación completa de capacitación CRM — escalonarla en 6 meses para minimizar la interrupción',pts:{Learning:10,Leadership:8,Foresight:7,Justice:4,Reporting:4},quality:'best'},{label:'Actualizar los módulos críticos, mantener el programa base, solo refrescos dirigidos',pts:{Learning:5,Leadership:5,Foresight:4,Justice:3,Reporting:3},quality:'mid'},{label:'El programa CRM actual pasó la última auditoría — programar una revisión para el próximo año fiscal',pts:{Learning:2,Leadership:2,Foresight:1,Justice:2,Reporting:2},quality:'poor'}],feedback:'Las fallas de CRM son un factor en más del 70% de los accidentes aéreos. Pasar una auditoría significa cumplir estándares mínimos — no estar seguro. El enfoque de renovación escalonada es inteligente: muestra compromiso del liderazgo mientras maneja la realidad operacional. La inversión en seguridad no es un gasto — es un seguro.'},
+  {round:2,title:'La Filtración a los Medios',desc:'Un periodista local publica una historia: "EMPLEADOS DE AEROLÍNEA DICEN QUE SE IGNORAN PREOCUPACIONES DE MANTENIMIENTO." Está basada en fragmentos de reportes internos sacados de contexto. La historia está mayormente equivocada, pero no del todo. Tu equipo de relaciones públicas quiere negarlo todo. Tu equipo legal quiere silencio. El equipo de mantenimiento quiere hablar.',choices:[{label:'Respuesta transparente: reconocer las preocupaciones, compartir lo que estás haciendo, invitar al diálogo',pts:{Learning:7,Leadership:9,Justice:8,Reporting:7,Foresight:5},quality:'best'},{label:'Comunicado mesurado: "Nos tomamos la seguridad en serio y estamos revisando las afirmaciones"',pts:{Learning:4,Leadership:5,Justice:5,Reporting:4,Foresight:3},quality:'mid'},{label:'Sin comentarios — responder valida la historia y crea exposición legal',pts:{Learning:2,Leadership:2,Justice:2,Reporting:1,Foresight:2},quality:'poor'}],feedback:'La transparencia es aterradora y casi siempre es lo correcto. Las aerolíneas que bloquean a los medios pierden la confianza pública Y la confianza de los empleados simultáneamente. Que tu equipo de mantenimiento quiera hablar es una BUENA señal — creen en lo que estás construyendo. El silencio les dice que su voz no importa.'},
+  // RONDA 4
+  {round:3,title:'La Advertencia del Algoritmo',desc:'Tu nuevo sistema de analítica de datos de vuelo con IA marca un patrón inusual: una desviación sutil pero consistente en los parámetros de rendimiento del motor en 12 aeronaves durante crucero a gran altitud. El patrón no coincide con ningún modo de falla conocido. Investigar significa sacar las 12 aeronaves para inspección — $3.2M en ingresos perdidos e interrupción masiva de programación.',choices:[{label:'Dejar en tierra las 12 aeronaves para inspección escalonada, informar al fabricante y al regulador',pts:{Foresight:10,Leadership:9,Learning:7,Reporting:6,Justice:4},quality:'best'},{label:'Inspeccionar 3 aeronaves de la muestra, continuar monitoreando el resto de cerca',pts:{Foresight:6,Leadership:5,Learning:5,Reporting:4,Justice:3},quality:'mid'},{label:'Continuar monitoreando — sin modo de falla conocido, sin requisito regulatorio para actuar',pts:{Foresight:2,Leadership:2,Learning:2,Reporting:2,Justice:2},quality:'poor'}],feedback:'Los patrones desconocidos son los más peligrosos. Cada investigación de accidente mayor incluye la línea "hubo señales precursoras." Los $3.2M se sienten enormes — hasta que los comparas con el costo de una pérdida total ($150M+), vidas humanas y la existencia de la aerolínea. La seguridad proactiva ES el caso de negocio.'},
+  {round:3,title:'La Resistencia del Veterano',desc:'El Capitán Hawkins, 28 años de experiencia y líder informal de los pilotos, se niega a usar la nueva app de Gestión de Riesgo por Fatiga. "Yo volaba antes de que existieran las apps. Sé cuándo estoy cansado." Otros pilotos seniors están siguiendo su ejemplo. Tus pilotos más jóvenes están atrapados en el medio.',choices:[{label:'Invitar a Hawkins a co-liderar la implementación, incorporar conocimiento veterano en la herramienta',pts:{Foresight:8,Justice:7,Leadership:7,Learning:6,Reporting:5},quality:'best'},{label:'Hacerlo obligatorio con un período de gracia, ofrecer sesiones de capacitación individuales',pts:{Foresight:5,Justice:4,Leadership:5,Learning:4,Reporting:3},quality:'mid'},{label:'Hacerlo opcional para capitanes con más de 20 años de experiencia — el respeto gana cumplimiento',pts:{Foresight:2,Justice:3,Leadership:3,Learning:2,Reporting:2},quality:'poor'}],feedback:'La resistencia a nueva tecnología de seguridad casi nunca es sobre la tecnología — es sobre respeto e identidad. Hawkins tiene 28 años de reconocimiento de patrones que ninguna app puede igualar. Al hacerlo co-líder, capturas su experiencia Y obtienes su aceptación. El peor movimiento es crear un sistema de dos niveles donde la experiencia te exime de las herramientas de seguridad.'},
+  {round:3,title:'El Riesgo Estacional',desc:'Tu equipo de ciencia de datos presenta evidencia convincente: hay un aumento del 340% en incidentes relacionados con turbulencia durante la temporada de monzones en tus rutas del sudeste asiático. Las medidas preventivas — radar meteorológico mejorado, capacitación adicional de tripulación, alternativas de ruta y actualizaciones de briefing a pasajeros — costarían $2M. La junta dice "hemos volado estas rutas durante 15 años sin un incidente mayor."',choices:[{label:'Invertir los $2M — presentar los datos, hacer el caso, implementar antes de la temporada de monzones',pts:{Foresight:10,Leadership:8,Learning:6,Reporting:4,Justice:4},quality:'best'},{label:'Implementar las medidas de bajo costo (briefings, opciones de ruta) y postergar las costosas',pts:{Foresight:5,Leadership:5,Learning:4,Reporting:3,Justice:3},quality:'mid'},{label:'15 años de operaciones seguras son los datos — volar en monzón es un riesgo conocido que manejamos bien',pts:{Foresight:1,Leadership:2,Learning:1,Reporting:2,Justice:2},quality:'poor'}],feedback:'"Siempre lo hemos hecho así" es la frase más peligrosa en aviación. El aumento del 340% es un hecho estadístico, no una opinión. Sobrevivir 15 años de vuelo en monzones no significa que estés seguro — significa que has tenido suerte. La suerte no es una estrategia de gestión de seguridad.'},
+  {round:3,title:'El Pánico de la Junta',desc:'Un competidor importante tiene un accidente fatal. En horas, el presidente de tu junta está al teléfono: "Gasta lo que sea necesario — nuevos simuladores, más inspectores, triplica el presupuesto de seguridad. No me importa el costo, solo asegúrate de que no nos pase a nosotros." El instinto es comprensible, pero el gasto reactivo sin estrategia desperdicia recursos y crea falsa confianza.',choices:[{label:'Presentar una respuesta mesurada: revisión dirigida de riesgos relevantes + hoja de ruta de inversión estratégica',pts:{Foresight:9,Leadership:9,Learning:7,Reporting:4,Justice:4},quality:'best'},{label:'Aceptar el aumento presupuestal, priorizar las mejoras más críticas, guardar el resto',pts:{Foresight:6,Leadership:6,Learning:5,Reporting:3,Justice:3},quality:'mid'},{label:'Tomar el dinero y correr — comprar todo en la lista de deseos de seguridad mientras la chequera está abierta',pts:{Foresight:3,Leadership:3,Learning:3,Reporting:2,Justice:2},quality:'poor'}],feedback:'El gasto por pánico después de un accidente de la industria es un patrón bien conocido — y rara vez mejora la seguridad. El dinero gastado sin análisis va a los lugares equivocados. La respuesta madura: usar el momento para asegurar inversión a largo plazo, pero dirigirla con datos. Una hoja de ruta estratégica sobrevive al lapso de atención de la junta.'},
+  // RONDA 5
+  {round:4,title:'Falla de Motor en Despegue',desc:'El Vuelo 227, completamente cargado, experimenta una falla catastrófica de motor en V1 durante el despegue de una pista corta en terreno montañoso. Este es el escenario de pesadilla. La tripulación tiene segundos para responder. Pero aquí está la clave: la calidad de su respuesta está determinada por la CULTURA que has construido. Entrenamiento CRM fuerte significa respuesta coordinada de la tripulación. Reporte saludable significa que han practicado esto. Cultura justa significa que confían entre sí.',choices:[{label:'Tu cultura responde: la tripulación ejecuta impecablemente, pasajeros a salvo, el incidente se convierte en caso de estudio de excelencia',pts:{Leadership:8,Learning:8,Justice:7,Reporting:7,Foresight:7},quality:'best'},{label:'La tripulación se desempeña adecuadamente — siguen procedimientos pero la comunicación se rompe brevemente bajo estrés',pts:{Leadership:5,Learning:5,Justice:4,Reporting:4,Foresight:4},quality:'mid'},{label:'La tripulación duda — el capitán anula al primer oficial, casi pérdida de control antes de recuperación',pts:{Leadership:2,Learning:2,Justice:2,Reporting:2,Foresight:2},quality:'poor'}],feedback:'El resultado de este escenario ya fue determinado por cada decisión que tomaste. Inversión en entrenamiento CRM, gestión de fatiga, cultura de reporte — todo converge en los 11 segundos entre la falla del motor y la decisión. La cultura no es lo que dices en las salas de juntas. Es lo que tu tripulación hace en V1.'},
+  {round:4,title:'El Denunciante',desc:'Un ex empleado va a los medios nacionales con documentos internos alegando "atajos sistemáticos en seguridad." Algunas acusaciones son problemas desactualizados que ya corregiste. Algunas son exageradas. Pero dos son preocupaciones legítimas que estás abordando actualmente. La historia sale al aire esta noche. Tu cultura justa — o falta de ella — determina lo que sucede después.',choices:[{label:'Adelantarse: conferencia de prensa reconociendo las preocupaciones válidas, mostrando las correcciones, invitando a los reguladores',pts:{Justice:9,Leadership:9,Reporting:7,Learning:6,Foresight:5},quality:'best'},{label:'Respuesta escrita detallada abordando cada punto factualmente, compartir con medios y regulador simultáneamente',pts:{Justice:6,Leadership:6,Reporting:5,Learning:5,Foresight:4},quality:'mid'},{label:'Amenazar con acción legal contra el denunciante por violación de confidencialidad',pts:{Justice:1,Leadership:1,Reporting:1,Learning:1,Foresight:1},quality:'poor'}],feedback:'Cómo respondes a los denunciantes define tu cultura más que cualquier documento de política. Las amenazas legales garantizan dos cosas: más denunciantes van a los medios en lugar de a la dirección, y cada empleado aprende que hablar es peligroso. El enfoque transparente es más difícil pero infinitamente más efectivo a largo plazo.'},
+  {round:4,title:'La Auditoría Sorpresa',desc:'La autoridad de aviación anuncia una auditoría integral no programada que comienza el lunes. Tienes el fin de semana para prepararte. Pero en una cultura de seguridad verdaderamente madura, no deberías NECESITAR prepararte — tus operaciones diarias deberían SER el estándar. Tus sistemas y documentación son herramientas vivas o carpetas polvorientas.',choices:[{label:'Operación normal — tus sistemas están actualizados, tu documentación está vigente, tu gente está segura',pts:{Reporting:8,Leadership:8,Learning:7,Foresight:8,Justice:6},quality:'best'},{label:'Revisión rápida de documentación, informar a los jefes de departamento, asegurar que los reportes estén archivados y al día',pts:{Reporting:5,Leadership:5,Learning:5,Foresight:5,Justice:4},quality:'mid'},{label:'Maratón de fin de semana — actualizar registros, preparar al personal con respuestas, asegurar que todo se vea conforme',pts:{Reporting:2,Leadership:2,Learning:2,Foresight:2,Justice:2},quality:'poor'}],feedback:'Si necesitas "prepararte" para una auditoría de seguridad, tu sistema de gestión de seguridad no es un sistema — es una actuación. Las organizaciones de mayor madurez reciben las auditorías con gusto porque son oportunidades de validación externa, no amenazas para sobrevivir. Tu estándar diario ES tu estándar de auditoría.'},
+  {round:4,title:'La Tormenta Perfecta',desc:'Un sistema meteorológico mayor se está desarrollando — potencial huracán categoría 4 que afecta tres de tus aeropuertos hub durante 72 horas. Tienes que decidir AHORA: cancelaciones preventivas y reposicionamiento ($8M+ de costo), o esperar los avisos oficiales del servicio meteorológico y reaccionar. Tus sistemas predictivos, tu gestión de fatiga de tripulación, tus canales de comunicación — todo lo que has construido está siendo puesto a prueba a la vez.',choices:[{label:'Activar contingencia completa: cancelaciones preventivas, reposicionamiento de tripulación, re-reserva de pasajeros, coordinación con socios',pts:{Foresight:10,Leadership:10,Learning:6,Reporting:6,Justice:6},quality:'best'},{label:'Activación parcial: cancelar vuelos de mayor riesgo, monitorear el resto, prepararse para escalamiento rápido',pts:{Foresight:6,Leadership:6,Learning:4,Reporting:4,Justice:4},quality:'mid'},{label:'Esperar avisos oficiales — actuar demasiado temprano desperdicia dinero y la tormenta podría cambiar de rumbo',pts:{Foresight:2,Leadership:2,Learning:2,Reporting:2,Justice:2},quality:'poor'}],feedback:'Aquí es donde la cultura de seguridad proactiva salva vidas y dinero. Las aerolíneas que activan temprano tienen costos totales más bajos (re-reservar es más barato que el caos), cero incidentes de seguridad con pasajeros, y recuperación más rápida. Esperar avisos oficiales significa competir con todas las demás aerolíneas por los mismos recursos en el último minuto. La previsión no se trata de predecir el futuro — se trata de estar preparado para él.'}
+];
 
-  // ── ROUND 2: Reporting & Just Culture ──
-  {
-    round:1, title:'The Honest Mechanic',
-    desc:'Mechanic Rivera approaches your office, visibly nervous. She cross-threaded a fuel line connector during a routine check and caught it before the aircraft left the hangar. No one else saw it. She fixed it. She could have stayed silent — but she didn\'t. The maintenance union rep is watching to see what happens.',
-    choices:[
-      {label:'Thank her publicly, use as a teaching case, review the connector design', pts:{Justice:10,Reporting:10,Learning:7,Leadership:6,Foresight:4}, quality:'best'},
-      {label:'Thank her privately, log the event, no further action needed', pts:{Justice:5,Reporting:5,Learning:3,Leadership:3,Foresight:2}, quality:'mid'},
-      {label:'Note the error in her file — accountability matters, even for self-reports', pts:{Justice:1,Reporting:1,Learning:1,Leadership:2,Foresight:1}, quality:'poor'}
-    ],
-    feedback:'This is the moment that defines your reporting culture. If Rivera gets punished, no one will ever self-report again. If she\'s celebrated, you\'ll get a flood of honest reports that let you find problems before they find passengers. The connector design review is the bonus — learning from the systemic issue.'
-  },
-  {
-    round:1, title:'The Cowboy Captain',
-    desc:'Captain Singh deviated from standard approach procedures during gusty crosswinds, using an unconventional technique he learned in the military. The landing was smooth. Passengers applauded. But your flight data monitoring flagged the deviation. The union says he\'s a hero. The training department says he\'s a liability.',
-    choices:[
-      {label:'Non-punitive review: understand WHY, evaluate if procedures need updating', pts:{Justice:9,Learning:10,Reporting:5,Leadership:5,Foresight:6}, quality:'best'},
-      {label:'Formal counseling — acknowledge skill but reinforce SOP compliance', pts:{Justice:5,Learning:4,Reporting:4,Leadership:5,Foresight:3}, quality:'mid'},
-      {label:'Suspend him from flying pending investigation — rules are rules', pts:{Justice:2,Learning:2,Reporting:2,Leadership:4,Foresight:2}, quality:'poor'}
-    ],
-    feedback:'Just Culture distinguishes between human error, at-risk behavior, and reckless behavior. Singh\'s deviation may reveal that your SOPs don\'t cover real-world conditions well enough. The best outcome: updated procedures that capture experienced knowledge AND maintain discipline.'
-  },
-  {
-    round:1, title:'The Silence Problem',
-    desc:'Your quarterly safety report shows near-miss reports are at an all-time low. The board is thrilled: "Proof our safety program is working!" But you know that in a mature safety culture, MORE near-miss reports typically means BETTER reporting — not fewer near-misses. Something isn\'t right.',
-    choices:[
-      {label:'Launch anonymous safety perception survey + reporting incentive program', pts:{Reporting:10,Learning:7,Justice:6,Leadership:6,Foresight:5}, quality:'best'},
-      {label:'Meet with line managers to discuss potential barriers to reporting', pts:{Reporting:6,Learning:5,Justice:4,Leadership:4,Foresight:3}, quality:'mid'},
-      {label:'Accept the positive trend — no need to look for problems that aren\'t there', pts:{Reporting:1,Learning:1,Justice:2,Leadership:2,Foresight:1}, quality:'poor'}
-    ],
-    feedback:'The most dangerous number in aviation safety is zero. Zero near-miss reports doesn\'t mean zero near-misses — it means people aren\'t talking. The best airlines see INCREASING near-miss reports as a positive indicator: it means the culture is healthy enough for honesty.'
-  },
-  {
-    round:1, title:'The Union Standoff',
-    desc:'You\'re rolling out a new digital safety reporting system — real-time, GPS-tagged, with analytics. The pilots\' union is pushing back hard: "This is surveillance disguised as safety. We won\'t participate." They threaten a work slowdown if you force it.',
-    choices:[
-      {label:'Pause rollout, form joint union-management design committee, co-create the system', pts:{Justice:8,Reporting:8,Leadership:7,Learning:5,Foresight:5}, quality:'best'},
-      {label:'Compromise: remove GPS tagging, keep anonymous options, proceed with launch', pts:{Justice:5,Reporting:6,Leadership:5,Learning:3,Foresight:4}, quality:'mid'},
-      {label:'Push through — the system meets regulatory requirements, union will adapt', pts:{Justice:2,Reporting:2,Leadership:3,Learning:2,Foresight:3}, quality:'poor'}
-    ],
-    feedback:'The best reporting systems in aviation were co-designed with the people who use them. NASA\'s ASRS, the gold standard, succeeded because pilots trusted it. Collaboration isn\'t weakness — it\'s how you build systems people actually use instead of systems they work around.'
-  },
+function getScenarios(){ return currentLang === 'es' ? SCENARIOS_ES : SCENARIOS_EN; }
 
-  // ── ROUND 3: Learning Culture ──
-  {
-    round:2, title:'The Bird Strike',
-    desc:'Flight 891 suffers a bird strike on approach, damaging the left engine cowling. The aircraft lands safely. Maintenance can patch the cowling and have the aircraft back in service in 6 hours. But you notice this is the third bird strike at this airport in two months, and the airline\'s wildlife management coordination is... nonexistent.',
-    choices:[
-      {label:'Full investigation: wildlife patterns, approach paths, airport coordination, fleet review', pts:{Learning:10,Foresight:8,Leadership:6,Reporting:5,Justice:3}, quality:'best'},
-      {label:'Repair the aircraft, file the bird strike report, flag the pattern for next quarter\'s review', pts:{Learning:5,Foresight:4,Leadership:4,Reporting:4,Justice:3}, quality:'mid'},
-      {label:'Standard repair and report — bird strikes happen, that\'s what engines are built for', pts:{Learning:2,Foresight:1,Leadership:2,Reporting:3,Justice:2}, quality:'poor'}
-    ],
-    feedback:'Bird strikes cause over $1.2 billion in aviation damage annually. The pattern of three strikes at one airport is a screaming signal. A full investigation isn\'t about one dented cowling — it\'s about the wildlife management gaps that could lead to a Sully-type event.'
-  },
-  {
-    round:2, title:'The Competitor\'s Crash',
-    desc:'A competitor airline has a runway overrun incident at an airport you both serve. No fatalities, but the investigation points to inadequate crew training for contaminated runway operations. Your airline uses the same runway, similar aircraft types, and... you haven\'t updated your contaminated runway training in 3 years.',
-    choices:[
-      {label:'Immediate proactive review of your own training, ops, and procedures for that airport', pts:{Learning:10,Foresight:9,Leadership:7,Reporting:4,Justice:3}, quality:'best'},
-      {label:'Monitor the official investigation and update your procedures once findings are published', pts:{Learning:5,Foresight:4,Leadership:4,Reporting:3,Justice:3}, quality:'mid'},
-      {label:'Different airline, different culture — your crews are well-trained, no action needed', pts:{Learning:1,Foresight:1,Leadership:2,Reporting:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'Learning from others\' mistakes is orders of magnitude cheaper than learning from your own. The best safety cultures don\'t wait for official reports — they ask "could this happen to us?" the same day. Waiting for the final report means waiting 12-18 months while your crews fly the same risks.'
-  },
-  {
-    round:2, title:'The Training Gap',
-    desc:'Your investigation into the bird strike pattern reveals something bigger: the root cause isn\'t birds — it\'s that your crew resource management training hasn\'t been updated since 2019. Pilots are making good individual decisions but poor team decisions under stress. Overhauling the program would cost $1.8M and ground crews for recurrent training for 6 weeks.',
-    choices:[
-      {label:'Full CRM training overhaul — phase it across 6 months to minimize disruption', pts:{Learning:10,Leadership:8,Foresight:7,Justice:4,Reporting:4}, quality:'best'},
-      {label:'Update the critical modules, keep the core program, targeted refreshers only', pts:{Learning:5,Leadership:5,Foresight:4,Justice:3,Reporting:3}, quality:'mid'},
-      {label:'The current CRM program passed the last audit — schedule a review for next fiscal year', pts:{Learning:2,Leadership:2,Foresight:1,Justice:2,Reporting:2}, quality:'poor'}
-    ],
-    feedback:'CRM failures are a factor in over 70% of aviation accidents. Passing an audit means meeting minimum standards — not being safe. The phased overhaul approach is smart: it shows leadership commitment while managing operational reality. Safety investment is not an expense — it\'s insurance.'
-  },
-  {
-    round:2, title:'The Media Leak',
-    desc:'A local journalist publishes a story: "AIRLINE INSIDERS SAY MAINTENANCE CONCERNS IGNORED." It\'s based on fragments of internal reports taken out of context. The story is mostly wrong, but not entirely. Your PR team wants to deny everything. Your legal team wants silence. The maintenance team wants to speak up.',
-    choices:[
-      {label:'Transparent response: acknowledge the concerns, share what you\'re doing, invite dialogue', pts:{Learning:7,Leadership:9,Justice:8,Reporting:7,Foresight:5}, quality:'best'},
-      {label:'Measured statement: "We take safety seriously and are reviewing the claims"', pts:{Learning:4,Leadership:5,Justice:5,Reporting:4,Foresight:3}, quality:'mid'},
-      {label:'No comment — engaging validates the story and creates legal exposure', pts:{Learning:2,Leadership:2,Justice:2,Reporting:1,Foresight:2}, quality:'poor'}
-    ],
-    feedback:'Transparency is terrifying and almost always the right move. Airlines that stonewall media lose public trust AND employee trust simultaneously. Your maintenance team wanting to speak up is a GOOD sign — they believe in what you\'re building. Silence tells them their voice doesn\'t matter.'
-  },
+const MATURITY_LEVELS_DATA = {
+  en: [
+    {name:'Pathological',desc:'Safety is seen as a problem caused by workers. Blame culture dominates.',min:0,max:25,cls:'lvl1',pct:12},
+    {name:'Reactive',desc:'Safety is taken seriously, but only after incidents occur. Band-aid solutions prevail.',min:26,max:45,cls:'lvl2',pct:28},
+    {name:'Calculative',desc:'Systems are in place and data is collected, but safety is managed by numbers rather than belief.',min:46,max:65,cls:'lvl3',pct:52},
+    {name:'Proactive',desc:'Safety leadership drives continuous improvement. Organizations actively seek to prevent future problems.',min:66,max:85,cls:'lvl4',pct:78},
+    {name:'Generative',desc:'Safety is how you do business. It\'s embedded in every decision, every conversation, every level. World-class.',min:86,max:100,cls:'lvl5',pct:94}
+  ],
+  es: [
+    {name:'Patológico',desc:'La seguridad se ve como un problema causado por los trabajadores. La cultura de culpa domina.',min:0,max:25,cls:'lvl1',pct:12},
+    {name:'Reactivo',desc:'La seguridad se toma en serio, pero solo después de que ocurren incidentes. Las soluciones de parche prevalecen.',min:26,max:45,cls:'lvl2',pct:28},
+    {name:'Calculativo',desc:'Los sistemas están implementados y se recopilan datos, pero la seguridad se gestiona por números en lugar de convicción.',min:46,max:65,cls:'lvl3',pct:52},
+    {name:'Proactivo',desc:'El liderazgo de seguridad impulsa la mejora continua. Las organizaciones buscan activamente prevenir problemas futuros.',min:66,max:85,cls:'lvl4',pct:78},
+    {name:'Generativo',desc:'La seguridad es cómo haces negocios. Está integrada en cada decisión, cada conversación, cada nivel. Clase mundial.',min:86,max:100,cls:'lvl5',pct:94}
+  ]
+};
+function getMaturityLevels(){ return MATURITY_LEVELS_DATA[currentLang] || MATURITY_LEVELS_DATA.en; }
 
-  // ── ROUND 4: Predictive Safety ──
-  {
-    round:3, title:'The Algorithm\'s Warning',
-    desc:'Your new AI-powered flight data analytics system flags an unusual pattern: a subtle but consistent deviation in engine performance parameters across 12 aircraft during high-altitude cruise. The pattern doesn\'t match any known failure mode. Investigating means pulling all 12 aircraft for inspection — $3.2M in lost revenue and massive schedule disruption.',
-    choices:[
-      {label:'Ground the 12 aircraft for phased inspection, brief the manufacturer and regulator', pts:{Foresight:10,Leadership:9,Learning:7,Reporting:6,Justice:4}, quality:'best'},
-      {label:'Inspect 3 aircraft from the sample, continue monitoring the rest closely', pts:{Foresight:6,Leadership:5,Learning:5,Reporting:4,Justice:3}, quality:'mid'},
-      {label:'Continue monitoring — no known failure mode, no regulatory requirement to act', pts:{Foresight:2,Leadership:2,Learning:2,Reporting:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'Unknown patterns are the most dangerous kind. Every major accident investigation includes the line "there were precursor signals." The $3.2M feels enormous — until you compare it to the cost of a hull loss ($150M+), lives, and the airline\'s existence. Proactive safety IS the business case.'
+const BRIEFINGS_DATA = {
+  en: {
+    Leadership:'Your organization may struggle with top-down safety commitment. Consider: Are your leaders modeling the behaviors they expect? Do safety investments survive budget pressure?',
+    Reporting:'Your reporting culture needs work. When people don\'t report, you\'re flying blind. Focus on making reporting easy, anonymous options available, and — crucially — showing that reports lead to action.',
+    Learning:'Your learning systems are underdeveloped. Investigations that end with blame don\'t prevent repeat events. Build systems that ask "why did this make sense to the person at the time?"',
+    Justice:'Your just culture may be inconsistent. When people fear punishment for honest mistakes, they hide them. Distinguish between human error, at-risk behavior, and reckless behavior — and respond proportionally.',
+    Foresight:'Your predictive capabilities are lacking. You\'re reacting to events rather than anticipating them. Invest in data analytics, trend monitoring, and the organizational courage to act on weak signals.'
   },
-  {
-    round:3, title:'The Veteran\'s Resistance',
-    desc:'Captain Hawkins, 28 years of experience and the pilots\' informal leader, refuses to use the new Fatigue Risk Management app. "I\'ve been flying before apps existed. I know when I\'m tired." Other senior pilots are following his lead. Your younger pilots are caught in the middle.',
-    choices:[
-      {label:'Invite Hawkins to co-lead the rollout, incorporate veteran knowledge into the tool', pts:{Foresight:8,Justice:7,Leadership:7,Learning:6,Reporting:5}, quality:'best'},
-      {label:'Make it mandatory with a grace period, offer one-on-one training sessions', pts:{Foresight:5,Justice:4,Leadership:5,Learning:4,Reporting:3}, quality:'mid'},
-      {label:'Make it optional for captains with 20+ years experience — respect earns compliance', pts:{Foresight:2,Justice:3,Leadership:3,Learning:2,Reporting:2}, quality:'poor'}
-    ],
-    feedback:'Resistance to new safety technology is almost never about the technology — it\'s about respect and identity. Hawkins has 28 years of pattern recognition that no app can match. By making him a co-leader, you capture his expertise AND get buy-in. The worst move is creating a two-tier system where experience exempts you from safety tools.'
-  },
-  {
-    round:3, title:'The Seasonal Risk',
-    desc:'Your data science team presents compelling evidence: there\'s a 340% increase in turbulence-related incidents during monsoon season on your Southeast Asian routes. Preemptive measures — enhanced weather radar, additional crew training, route alternatives, and passenger briefing updates — would cost $2M. The board says "we\'ve flown these routes for 15 years without a major incident."',
-    choices:[
-      {label:'Invest the $2M — present the data, make the case, implement before monsoon season', pts:{Foresight:10,Leadership:8,Learning:6,Reporting:4,Justice:4}, quality:'best'},
-      {label:'Implement the low-cost measures (briefings, route options) and defer the expensive ones', pts:{Foresight:5,Leadership:5,Learning:4,Reporting:3,Justice:3}, quality:'mid'},
-      {label:'15 years of safe operations is the data — monsoon flying is a known risk we manage well', pts:{Foresight:1,Leadership:2,Learning:1,Reporting:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'"We\'ve always done it this way" is the most dangerous sentence in aviation. The 340% increase is a statistical fact, not an opinion. Surviving 15 years of monsoon flying doesn\'t mean you\'re safe — it means you\'ve been lucky. Luck is not a safety management strategy.'
-  },
-  {
-    round:3, title:'The Board\'s Panic',
-    desc:'A major competitor has a fatal accident. Within hours, your board chair is on the phone: "Spend whatever it takes — new simulators, more inspectors, triple the safety budget. I don\'t care about the cost, just make sure it doesn\'t happen to us." The instinct is understandable, but reactive spending without strategy wastes resources and creates false confidence.',
-    choices:[
-      {label:'Present a measured response: targeted review of relevant risks + strategic investment roadmap', pts:{Foresight:9,Leadership:9,Learning:7,Reporting:4,Justice:4}, quality:'best'},
-      {label:'Accept the budget increase, prioritize the most critical upgrades, bank the rest', pts:{Foresight:6,Leadership:6,Learning:5,Reporting:3,Justice:3}, quality:'mid'},
-      {label:'Take the money and run — buy everything on the safety wishlist while the checkbook is open', pts:{Foresight:3,Leadership:3,Learning:3,Reporting:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'Panic spending after an industry accident is a well-known pattern — and it rarely improves safety. Money spent without analysis goes to the wrong places. The mature response: use the moment to secure long-term investment, but direct it with data. A strategic roadmap outlasts the board\'s attention span.'
-  },
-
-  // ── ROUND 5: The Test ──
-  {
-    round:4, title:'Engine Failure on Takeoff',
-    desc:'Flight 227, fully loaded, experiences catastrophic engine failure at V1 during takeoff from a short runway in mountainous terrain. This is the nightmare scenario. The crew has seconds to respond. But here\'s the thing: their response quality is determined by the CULTURE you\'ve built. Strong CRM training means coordinated crew response. Healthy reporting means they\'ve practiced this. Just culture means they trust each other.',
-    choices:[
-      {label:'Your culture delivers: crew executes flawlessly, passengers safe, incident becomes a case study in excellence', pts:{Leadership:8,Learning:8,Justice:7,Reporting:7,Foresight:7}, quality:'best'},
-      {label:'Crew performs adequately — they follow procedures but communication breaks down briefly under stress', pts:{Leadership:5,Learning:5,Justice:4,Reporting:4,Foresight:4}, quality:'mid'},
-      {label:'Crew hesitates — captain overrides first officer, near-Loss of control before recovery', pts:{Leadership:2,Learning:2,Justice:2,Reporting:2,Foresight:2}, quality:'poor'}
-    ],
-    feedback:'This scenario\'s outcome was already determined by every decision you\'ve made. CRM training investment, fatigue management, reporting culture — they all converge in the 11 seconds between engine failure and decision. Culture isn\'t what you say in boardrooms. It\'s what your crew does at V1.'
-  },
-  {
-    round:4, title:'The Whistleblower',
-    desc:'A former employee goes to national media with internal documents alleging "systematic safety shortcuts." Some allegations are outdated issues you\'ve already fixed. Some are exaggerated. But two are legitimate concerns you\'re currently addressing. The story airs tonight. Your just culture — or lack thereof — determines what happens next.',
-    choices:[
-      {label:'Get ahead of it: press conference acknowledging the valid concerns, showing the fixes, inviting regulators', pts:{Justice:9,Leadership:9,Reporting:7,Learning:6,Foresight:5}, quality:'best'},
-      {label:'Detailed written response addressing each point factually, share with media and regulator simultaneously', pts:{Justice:6,Leadership:6,Reporting:5,Learning:5,Foresight:4}, quality:'mid'},
-      {label:'Threaten legal action against the whistleblower for breach of confidentiality', pts:{Justice:1,Leadership:1,Reporting:1,Learning:1,Foresight:1}, quality:'poor'}
-    ],
-    feedback:'How you respond to whistleblowers defines your culture more than any policy document. Legal threats guarantee two things: more whistleblowers go to media instead of management, and every employee learns that speaking up is dangerous. The transparent approach is harder but infinitely more effective long-term.'
-  },
-  {
-    round:4, title:'The Surprise Audit',
-    desc:'The aviation authority announces an unscheduled comprehensive safety audit starting Monday. You have the weekend to prepare. But in a truly mature safety culture, you shouldn\'t NEED to prepare — your daily operations should BE the standard. Your systems and documentation are either living tools or dusty binders.',
-    choices:[
-      {label:'Business as usual — your systems are current, your documentation is live, your people are confident', pts:{Reporting:8,Leadership:8,Learning:7,Foresight:8,Justice:6}, quality:'best'},
-      {label:'Quick review of documentation, brief department heads, ensure reports are filed and current', pts:{Reporting:5,Leadership:5,Learning:5,Foresight:5,Justice:4}, quality:'mid'},
-      {label:'Weekend scramble — update logs, coach staff on answers, ensure everything looks compliant', pts:{Reporting:2,Leadership:2,Learning:2,Foresight:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'If you need to "prepare" for a safety audit, your safety management system isn\'t a system — it\'s a performance. The highest-maturity organizations welcome audits because they\'re opportunities for external validation, not threats to be survived. Your daily standard IS your audit standard.'
-  },
-  {
-    round:4, title:'The Perfect Storm',
-    desc:'A major weather system is developing — potential category 4 hurricane affecting three of your hub airports over 72 hours. You have to decide NOW: preemptive cancellations and repositioning ($8M+ cost), or wait for official weather service advisories and react. Your predictive systems, your crew fatigue management, your communication channels — everything you\'ve built is being tested at once.',
-    choices:[
-      {label:'Activate full contingency: preemptive cancellations, crew repositioning, passenger rebooking, partner coordination', pts:{Foresight:10,Leadership:10,Learning:6,Reporting:6,Justice:6}, quality:'best'},
-      {label:'Partial activation: cancel highest-risk flights, monitor the rest, prepare for rapid scaling', pts:{Foresight:6,Leadership:6,Learning:4,Reporting:4,Justice:4}, quality:'mid'},
-      {label:'Wait for official advisories — acting too early wastes money and the storm might turn', pts:{Foresight:2,Leadership:2,Learning:2,Reporting:2,Justice:2}, quality:'poor'}
-    ],
-    feedback:'This is where proactive safety culture saves lives and money. Airlines that activate early have lower total costs (rebooking is cheaper than chaos), zero passenger safety incidents, and faster recovery. Waiting for official advisories means competing with every other airline for the same resources at the last minute. Foresight isn\'t about predicting the future — it\'s about being ready for it.'
+  es: {
+    Leadership:'Tu organización puede estar luchando con el compromiso de seguridad desde la cúpula. Considera: ¿Están tus líderes modelando los comportamientos que esperan? ¿Las inversiones en seguridad sobreviven la presión presupuestal?',
+    Reporting:'Tu cultura de reporte necesita trabajo. Cuando la gente no reporta, estás volando a ciegas. Enfócate en hacer el reporte fácil, opciones anónimas disponibles, y — crucialmente — mostrar que los reportes conducen a la acción.',
+    Learning:'Tus sistemas de aprendizaje están subdesarrollados. Las investigaciones que terminan en culpa no previenen eventos repetidos. Construye sistemas que pregunten "¿por qué esto tenía sentido para la persona en ese momento?"',
+    Justice:'Tu cultura justa puede ser inconsistente. Cuando la gente teme ser castigada por errores honestos, los oculta. Distingue entre error humano, comportamiento en riesgo y comportamiento imprudente — y responde proporcionalmente.',
+    Foresight:'Tus capacidades predictivas son insuficientes. Estás reaccionando a eventos en lugar de anticiparlos. Invierte en analítica de datos, monitoreo de tendencias, y el coraje organizacional para actuar ante señales débiles.'
   }
-];
+};
 
 // ═══════════════════════════════════════
 // GAME STATE
@@ -487,15 +513,15 @@ let state = {
   scores: {Leadership:0,Reporting:0,Learning:0,Justice:0,Foresight:0},
   maxScores: {Leadership:0,Reporting:0,Learning:0,Justice:0,Foresight:0},
   currentScenario: 0,
-  choices: [], // index of choice per scenario
+  choices: [],
   lead: null,
   started: false
 };
 
 // Compute max possible scores per dimension
-SCENARIOS.forEach(s => {
-  const best = s.choices[0]; // quality:'best' is always first
-  DIMS.forEach(d => { state.maxScores[d] += (best.pts[d]||0); });
+SCENARIOS_EN.forEach(s => {
+  const best = s.choices[0];
+  DIMS_KEYS.forEach(d => { state.maxScores[d] += (best.pts[d]||0); });
 });
 
 // ═══════════════════════════════════════
@@ -539,10 +565,9 @@ function submitLead(){
   }
   document.getElementById('formErr').style.display='none';
   state.lead={name,email,company,title,country};
-  // Send to formsubmit.co
   fetch('https://formsubmit.co/ajax/divinesuccessflow@gmail.com',{
     method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'},
-    body:JSON.stringify({name,email,company,title,country,_subject:'🎮 New Flight Commander Player: '+name,_template:'table'})
+    body:JSON.stringify({name,email,company,title,country,_subject:(currentLang==='es'?'🎮 Nuevo Jugador Flight Commander: ':'🎮 New Flight Commander Player: ')+name,_template:'table'})
   }).catch(()=>{});
   localStorage.setItem('fc_lead',JSON.stringify(state.lead));
   showBriefing(0);
@@ -551,9 +576,14 @@ function submitLead(){
 // ═══════════════════════════════════════
 // BRIEFING
 // ═══════════════════════════════════════
+let currentBriefingRound = 0;
+function getCurrentRoundData(){
+  return getRoundNames()[currentBriefingRound];
+}
 function showBriefing(roundIdx){
-  const r=ROUND_NAMES[roundIdx];
-  document.getElementById('briefPhase').textContent=PHASES[roundIdx];
+  currentBriefingRound = roundIdx;
+  const r=getRoundNames()[roundIdx];
+  document.getElementById('briefPhase').textContent=getPhases()[roundIdx];
   document.getElementById('briefTitle').textContent=r.title;
   document.getElementById('briefSub').textContent=r.sub;
   document.getElementById('briefDesc').textContent=r.desc;
@@ -567,8 +597,9 @@ function startRound(){ showScreen('scenario'); renderScenario(); }
 // ═══════════════════════════════════════
 function renderMiniGauges(){
   const wrap=document.getElementById('miniGauges');
+  const dims = getDims();
   wrap.innerHTML='';
-  DIMS.forEach((d,i)=>{
+  DIMS_KEYS.forEach((d,i)=>{
     const pct=state.maxScores[d]>0?Math.round(state.scores[d]/state.maxScores[d]*100):0;
     wrap.innerHTML+=`<div class="mini-gauge"><span class="mg-icon">${DIM_ICONS[i]}</span><div class="mg-bar"><div class="mg-fill" style="width:${pct}%;background:${DIM_COLORS[i]}"></div></div><span class="mg-val">${state.scores[d]}</span></div>`;
   });
@@ -579,12 +610,13 @@ function renderMiniGauges(){
 // ═══════════════════════════════════════
 function renderScenario(){
   const idx=state.currentScenario;
-  const sc=SCENARIOS[idx];
+  const sc=getScenarios()[idx];
   const round=sc.round;
-  document.getElementById('hudPhase').textContent=PHASES[round];
+  const phases = getPhases();
+  document.getElementById('hudPhase').textContent=phases[round];
   document.getElementById('hudProgress').textContent=`${idx+1} / 20`;
   document.getElementById('progressFill').style.width=((idx)/20*100)+'%';
-  document.getElementById('scRound').textContent=`ROUND ${round+1} · SCENARIO ${(idx%4)+1}`;
+  document.getElementById('scRound').textContent=`${t('round').toUpperCase()} ${round+1} · ${t('scenario').toUpperCase()} ${(idx%4)+1}`;
   document.getElementById('scTitle').textContent=sc.title;
   document.getElementById('scDesc').textContent=sc.desc;
   document.getElementById('feedbackBox').style.display='none';
@@ -597,51 +629,46 @@ function renderScenario(){
   sc.choices.forEach((ch,ci)=>{
     const btn=document.createElement('button');
     btn.className='choice-btn';
-    btn.innerHTML=`<span class="choice-label">OPTION ${labels[ci]}</span>${ch.label}`;
+    btn.innerHTML=`<span class="choice-label">${t('option')} ${labels[ci]}</span>${ch.label}`;
     btn.onclick=()=>selectChoice(ci);
     choicesDiv.appendChild(btn);
   });
 
-  // Re-trigger animation
   const card=document.getElementById('scenarioCard');
   card.style.animation='none'; card.offsetHeight; card.style.animation='cardIn .5s ease';
 }
 
 function selectChoice(ci){
   const idx=state.currentScenario;
-  const sc=SCENARIOS[idx];
+  const sc=getScenarios()[idx];
   const ch=sc.choices[ci];
   state.choices[idx]=ci;
 
-  // Apply scores
-  DIMS.forEach(d=>{ state.scores[d]+=(ch.pts[d]||0); });
+  DIMS_KEYS.forEach(d=>{ state.scores[d]+=(ch.pts[d]||0); });
   renderMiniGauges();
 
-  // Highlight
   document.querySelectorAll('.choice-btn').forEach((b,i)=>{ b.classList.toggle('selected',i===ci); b.onclick=null; b.style.cursor='default'; });
 
-  // Show feedback
   const fb=document.getElementById('feedbackBox');
   document.getElementById('feedbackText').textContent=sc.feedback;
+  const dims = getDims();
   const ptsDiv=document.getElementById('ptsDisplay');
   ptsDiv.innerHTML='';
-  DIMS.forEach((d,i)=>{ const v=ch.pts[d]||0; if(v>0) ptsDiv.innerHTML+=`<span class="pts-chip${v<=3?' neg':''}">${DIM_ICONS[i]} ${d}: +${v}</span>`; });
+  DIMS_KEYS.forEach((d,i)=>{ const v=ch.pts[d]||0; if(v>0) ptsDiv.innerHTML+=`<span class="pts-chip${v<=3?' neg':''}">${DIM_ICONS[i]} ${dims[i]}: +${v}</span>`; });
   fb.style.display='block';
 
-  // Next button
   const nw=document.getElementById('nextWrap');
   nw.style.display='block';
   const nb=document.getElementById('nextBtn');
-  nb.textContent = idx===19 ? 'VIEW RESULTS' : (((idx+1)%4===0) ? 'NEXT ROUND' : 'NEXT SCENARIO');
+  nb.textContent = idx===19 ? t('viewResults') : (((idx+1)%4===0) ? t('nextRound') : t('nextScenario'));
 
-  // Save
   localStorage.setItem('fc_state',JSON.stringify(state));
 }
 
 function nextScenario(){
   state.currentScenario++;
   if(state.currentScenario>=20){ showResults(); return; }
-  if(state.currentScenario%4===0){ showBriefing(SCENARIOS[state.currentScenario].round); return; }
+  if(state.currentScenario%4===0){ showBriefing(getScenarios()[state.currentScenario].round); return; }
   renderScenario();
   window.scrollTo(0,0);
 }
@@ -649,68 +676,54 @@ function nextScenario(){
 // ═══════════════════════════════════════
 // RESULTS
 // ═══════════════════════════════════════
-const MATURITY_LEVELS=[
-  {name:'Pathological',desc:'Safety is seen as a problem caused by workers. Blame culture dominates.',min:0,max:25,cls:'lvl1',pct:12},
-  {name:'Reactive',desc:'Safety is taken seriously, but only after incidents occur. Band-aid solutions prevail.',min:26,max:45,cls:'lvl2',pct:28},
-  {name:'Calculative',desc:'Systems are in place and data is collected, but safety is managed by numbers rather than belief.',min:46,max:65,cls:'lvl3',pct:52},
-  {name:'Proactive',desc:'Safety leadership drives continuous improvement. Organizations actively seek to prevent future problems.',min:66,max:85,cls:'lvl4',pct:78},
-  {name:'Generative',desc:'Safety is how you do business. It\'s embedded in every decision, every conversation, every level. World-class.',min:86,max:100,cls:'lvl5',pct:94}
-];
-
 function showResults(){
   showScreen('results');
-  const total=DIMS.reduce((s,d)=>s+state.scores[d],0);
-  const maxTotal=DIMS.reduce((s,d)=>s+state.maxScores[d],0);
+  const MATURITY_LEVELS = getMaturityLevels();
+  const total=DIMS_KEYS.reduce((s,d)=>s+state.scores[d],0);
+  const maxTotal=DIMS_KEYS.reduce((s,d)=>s+state.maxScores[d],0);
   const pctScore=Math.round(total/maxTotal*100);
   const level=MATURITY_LEVELS.find(l=>pctScore>=l.min&&pctScore<=l.max)||MATURITY_LEVELS[2];
   const lvlIdx=MATURITY_LEVELS.indexOf(level)+1;
 
   document.getElementById('maturityBadge').className='maturity-badge '+level.cls;
-  document.getElementById('maturityBadge').textContent='LEVEL '+lvlIdx;
+  document.getElementById('maturityBadge').textContent=t('level').toUpperCase()+' '+lvlIdx;
   document.getElementById('maturityTitle').textContent=level.name;
-  document.getElementById('percentileText').textContent=`You scored better than ${level.pct}% of aviation leaders`;
+  document.getElementById('percentileText').textContent=t('scoredBetter').replace('{pct}',level.pct);
 
   // Result gauges
+  const dims = getDims();
   const rg=document.getElementById('resultGauges');
   rg.innerHTML='';
-  DIMS.forEach((d,i)=>{
+  DIMS_KEYS.forEach((d,i)=>{
     const pct=state.maxScores[d]>0?Math.round(state.scores[d]/state.maxScores[d]*100):0;
-    rg.innerHTML+=`<div class="res-gauge"><div class="rg-icon">${DIM_ICONS[i]}</div><div class="rg-name">${d}</div><div class="rg-bar"><div class="rg-fill" style="width:0%;background:${DIM_COLORS[i]}"></div></div><div class="rg-score">${state.scores[d]} / ${state.maxScores[d]}</div></div>`;
+    rg.innerHTML+=`<div class="res-gauge"><div class="rg-icon">${DIM_ICONS[i]}</div><div class="rg-name">${dims[i]}</div><div class="rg-bar"><div class="rg-fill" style="width:0%;background:${DIM_COLORS[i]}"></div></div><div class="rg-score">${state.scores[d]} / ${state.maxScores[d]}</div></div>`;
   });
-  // Animate fills
   setTimeout(()=>{
     rg.querySelectorAll('.rg-fill').forEach((f,i)=>{
-      const d=DIMS[i];
+      const d=DIMS_KEYS[i];
       f.style.width=Math.round(state.scores[d]/state.maxScores[d]*100)+'%';
     });
   },200);
 
-  // Radar chart
   drawRadar();
-
-  // Flight path
   drawFlightPath();
 
   // Personal briefing
-  const weakest=DIMS.slice().sort((a,b)=>(state.scores[a]/state.maxScores[a])-(state.scores[b]/state.maxScores[b]));
+  const briefings = BRIEFINGS_DATA[currentLang] || BRIEFINGS_DATA.en;
+  const weakest=DIMS_KEYS.slice().sort((a,b)=>(state.scores[a]/state.maxScores[a])-(state.scores[b]/state.maxScores[b]));
   const w1=weakest[0], w2=weakest[1];
-  const briefings={
-    Leadership:'Your organization may struggle with top-down safety commitment. Consider: Are your leaders modeling the behaviors they expect? Do safety investments survive budget pressure?',
-    Reporting:'Your reporting culture needs work. When people don\'t report, you\'re flying blind. Focus on making reporting easy, anonymous options available, and — crucially — showing that reports lead to action.',
-    Learning:'Your learning systems are underdeveloped. Investigations that end with blame don\'t prevent repeat events. Build systems that ask "why did this make sense to the person at the time?"',
-    Justice:'Your just culture may be inconsistent. When people fear punishment for honest mistakes, they hide them. Distinguish between human error, at-risk behavior, and reckless behavior — and respond proportionally.',
-    Foresight:'Your predictive capabilities are lacking. You\'re reacting to events rather than anticipating them. Invest in data analytics, trend monitoring, and the organizational courage to act on weak signals.'
-  };
-  document.getElementById('personalBrief').innerHTML=`<strong>🎯 Priority Development Areas</strong><br><br><strong>${w1}:</strong> ${briefings[w1]}<br><br><strong>${w2}:</strong> ${briefings[w2]}<br><br><strong>Overall:</strong> ${level.desc}`;
+  const dimNames = {};
+  DIMS_KEYS.forEach((d,i)=>dimNames[d]=dims[i]);
+  document.getElementById('personalBrief').innerHTML=`<strong>${t('priorityAreas')}</strong><br><br><strong>${dimNames[w1]}:</strong> ${briefings[w1]}<br><br><strong>${dimNames[w2]}:</strong> ${briefings[w2]}<br><br><strong>${t('overall')}:</strong> ${level.desc}`;
 }
 
 function drawRadar(){
   const canvas=document.getElementById('radarCanvas');
   const ctx=canvas.getContext('2d');
+  const dims = getDims();
   const W=300,H=300,cx=W/2,cy=H/2,R=110;
   ctx.clearRect(0,0,W,H);
 
-  // Grid
   for(let ring=1;ring<=5;ring++){
     const r=R*ring/5;
     ctx.beginPath();
@@ -721,22 +734,19 @@ function drawRadar(){
     }
     ctx.closePath(); ctx.strokeStyle='rgba(100,116,139,.25)'; ctx.stroke();
   }
-  // Axes
   for(let i=0;i<5;i++){
     const angle=Math.PI*2*i/5-Math.PI/2;
     ctx.beginPath(); ctx.moveTo(cx,cy); ctx.lineTo(cx+R*Math.cos(angle),cy+R*Math.sin(angle)); ctx.strokeStyle='rgba(100,116,139,.2)'; ctx.stroke();
   }
-  // Data
   ctx.beginPath();
-  DIMS.forEach((d,i)=>{
+  DIMS_KEYS.forEach((d,i)=>{
     const pct=state.maxScores[d]>0?state.scores[d]/state.maxScores[d]:0;
     const angle=Math.PI*2*i/5-Math.PI/2;
     const x=cx+R*pct*Math.cos(angle), y=cy+R*pct*Math.sin(angle);
     i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
   });
   ctx.closePath(); ctx.fillStyle='rgba(0,229,255,.15)'; ctx.fill(); ctx.strokeStyle='#00e5ff'; ctx.lineWidth=2; ctx.stroke();
-  // Dots + labels
-  DIMS.forEach((d,i)=>{
+  DIMS_KEYS.forEach((d,i)=>{
     const pct=state.maxScores[d]>0?state.scores[d]/state.maxScores[d]:0;
     const angle=Math.PI*2*i/5-Math.PI/2;
     const x=cx+R*pct*Math.cos(angle), y=cy+R*pct*Math.sin(angle);
@@ -755,17 +765,15 @@ function drawFlightPath(){
 
   const pad=30;
   const segW=(W-2*pad)/19;
-  // Path line
   ctx.beginPath();
   for(let i=0;i<20;i++){
     const x=pad+i*segW;
     const ch=state.choices[i]||0;
-    const quality=ch===0?1:ch===1?.5:0; // 0=best,1=mid,2=poor
+    const quality=ch===0?1:ch===1?.5:0;
     const y=H-pad-(quality*(H-2*pad));
     i===0?ctx.moveTo(x,y):ctx.lineTo(x,y);
   }
   ctx.strokeStyle='rgba(0,229,255,.6)'; ctx.lineWidth=2; ctx.stroke();
-  // Dots
   for(let i=0;i<20;i++){
     const x=pad+i*segW;
     const ch=state.choices[i]||0;
@@ -774,7 +782,6 @@ function drawFlightPath(){
     const color=ch===0?'#00ff88':ch===1?'#ffd700':'#ff2d55';
     ctx.beginPath(); ctx.arc(x,y,4,0,Math.PI*2); ctx.fillStyle=color; ctx.fill();
   }
-  // Round dividers
   for(let r=1;r<5;r++){
     const x=pad+r*4*segW-segW/2;
     ctx.beginPath(); ctx.moveTo(x,10); ctx.lineTo(x,H-10); ctx.strokeStyle='rgba(100,116,139,.2)'; ctx.lineWidth=1; ctx.stroke();
@@ -787,18 +794,19 @@ function drawFlightPath(){
 // SHARING
 // ═══════════════════════════════════════
 function getShareText(){
-  const total=DIMS.reduce((s,d)=>s+state.scores[d],0);
-  const maxTotal=DIMS.reduce((s,d)=>s+state.maxScores[d],0);
+  const MATURITY_LEVELS = getMaturityLevels();
+  const total=DIMS_KEYS.reduce((s,d)=>s+state.scores[d],0);
+  const maxTotal=DIMS_KEYS.reduce((s,d)=>s+state.maxScores[d],0);
   const pct=Math.round(total/maxTotal*100);
   const level=MATURITY_LEVELS.find(l=>pct>=l.min&&pct<=l.max)||MATURITY_LEVELS[2];
   const lvlIdx=MATURITY_LEVELS.indexOf(level)+1;
-  return `✈️ I scored Level ${lvlIdx}: ${level.name} on Flight Commander: Safety Culture Simulator! Can you beat me?\n\n🛡️ Leadership · 📢 Reporting · 📘 Learning · ⚖️ Justice · 📡 Foresight\n\nPlay now 👇`;
+  return t('shareMsg').replace('{lvl}',lvlIdx).replace('{name}',level.name);
 }
 
 function shareLinkedIn(){ window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(window.location.href),'_blank'); }
 function shareTwitter(){ window.open('https://twitter.com/intent/tweet?text='+encodeURIComponent(getShareText())+'&url='+encodeURIComponent(window.location.href),'_blank'); }
 function copyResult(){
-  navigator.clipboard.writeText(getShareText()+'\n'+window.location.href).then(()=>alert('Copied to clipboard!')).catch(()=>{});
+  navigator.clipboard.writeText(getShareText()+'\n'+window.location.href).then(()=>alert(t('copied'))).catch(()=>{});
 }
 
 function restartGame(){
@@ -808,12 +816,11 @@ function restartGame(){
   showBriefing(0);
 }
 
-// ═══════════════════════════════════════
-// LOAD SAVED STATE
-// ═══════════════════════════════════════
+// Init language on load
 (function(){
   const saved=localStorage.getItem('fc_state');
-  if(saved){ try{ const s=JSON.parse(saved); if(s.currentScenario>0&&s.currentScenario<20){ state=s; /* Recalculate maxScores */ state.maxScores={Leadership:0,Reporting:0,Learning:0,Justice:0,Foresight:0}; SCENARIOS.forEach(sc=>{ const best=sc.choices[0]; DIMS.forEach(d=>{ state.maxScores[d]+=(best.pts[d]||0); }); }); } }catch(e){} }
+  if(saved){ try{ const s=JSON.parse(saved); if(s.currentScenario>0&&s.currentScenario<20){ state=s; state.maxScores={Leadership:0,Reporting:0,Learning:0,Justice:0,Foresight:0}; SCENARIOS_EN.forEach(sc=>{ const best=sc.choices[0]; DIMS_KEYS.forEach(d=>{ state.maxScores[d]+=(best.pts[d]||0); }); }); } }catch(e){} }
+  setLang(currentLang);
 })();
 </script>
 </body>
